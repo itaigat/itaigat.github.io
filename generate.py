@@ -16,6 +16,8 @@ PUBS_PLACEHOLDER = "<!-- PUBLICATIONS -->"
 YEAR_NAV_PLACEHOLDER = "<!-- YEAR_NAV -->"
 STYLE_PLACEHOLDER = "<!-- INLINE_STYLE -->"
 SCRIPT_PLACEHOLDER = "<!-- INLINE_SCRIPT -->"
+FAVICON_PLACEHOLDER = "<!-- INLINE_FAVICON -->"
+PORTRAIT_PLACEHOLDER = "<!-- INLINE_PORTRAIT -->"
 CSP_STYLE_PLACEHOLDER = "<!-- CSP_STYLE_HASH -->"
 CSP_SCRIPT_PLACEHOLDER = "<!-- CSP_SCRIPT_HASH -->"
 EAGER_YEAR_GROUPS = 2  # Render top 2 years eagerly; defer layout/paint for older years
@@ -93,11 +95,22 @@ def _minify_css(css: str) -> str:
     return css
 
 
+def _data_uri(path: Path, mime: str) -> str:
+    b64 = base64.b64encode(path.read_bytes()).decode("ascii")
+    return f"data:{mime};base64,{b64}"
+
+
 def _inline_css(base_dir: Path) -> tuple[str, str]:
     raw_css = (base_dir / "css" / "main.css").read_text(encoding="utf-8")
-    root_css = raw_css.replace("url('../fonts/", "url('fonts/")
-    minified = _minify_css(root_css)
+    font_uri = _data_uri(base_dir / "fonts" / "cutive-mono.woff2", "font/woff2")
+    inlined_css = raw_css.replace("url('../fonts/cutive-mono.woff2')", f"url('{font_uri}')")
+    minified = _minify_css(inlined_css)
     return minified, _sha256_csp(minified)
+
+
+def _inline_favicon(base_dir: Path) -> str:
+    svg = (base_dir / "favicon.svg").read_text(encoding="utf-8").strip()
+    return "data:image/svg+xml," + svg.replace("#", "%23").replace('"', "'")
 
 
 def _render_paper(paper: dict) -> str:
@@ -169,6 +182,8 @@ def build_site() -> None:
         YEAR_NAV_PLACEHOLDER,
         STYLE_PLACEHOLDER,
         SCRIPT_PLACEHOLDER,
+        FAVICON_PLACEHOLDER,
+        PORTRAIT_PLACEHOLDER,
         CSP_STYLE_PLACEHOLDER,
         CSP_SCRIPT_PLACEHOLDER,
     ):
@@ -177,6 +192,8 @@ def build_site() -> None:
 
     css_min, style_hash = _inline_css(base_dir)
     script_hash = _sha256_csp(INLINE_JS)
+    favicon_uri = _inline_favicon(base_dir)
+    portrait_uri = _data_uri(base_dir / "images" / "prof_pic.webp", "image/webp")
     papers = json.loads((base_dir / "publications.json").read_text(encoding="utf-8"))
     year_nav, pubs_html = _render_publications(papers)
 
@@ -184,6 +201,8 @@ def build_site() -> None:
         template
         .replace(CSP_STYLE_PLACEHOLDER, style_hash, 1)
         .replace(CSP_SCRIPT_PLACEHOLDER, script_hash, 1)
+        .replace(FAVICON_PLACEHOLDER, favicon_uri, 1)
+        .replace(PORTRAIT_PLACEHOLDER, portrait_uri, 1)
         .replace(STYLE_PLACEHOLDER, f"<style>{css_min}</style>", 1)
         .replace(YEAR_NAV_PLACEHOLDER, year_nav, 1)
         .replace(PUBS_PLACEHOLDER, pubs_html, 1)

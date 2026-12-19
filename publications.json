@@ -1,0 +1,365 @@
+[
+  {
+    "title": "TextSeal2: Distortion-Free LLM Watermarking with Copula Mixing and Memoryless Races",
+    "authors": "Tom Sander, Pierre Fernandez, Itai Gat, Haiming Bao, Jiaxin Shi, Jason Park, Valeriu Lacatusu, Sylvestre-Alvise Rebuffi, Hongyan Chang, Hady Elsahar, Tomáš Souček, Tuan Tran, Surya Parimi, Alexandre Mourachko",
+    "venue": "arXiv, 2026",
+    "year": 2026,
+    "links": {
+      "PDF": "https://arxiv.org/abs/2610.40613",
+      "Code": "https://github.com/facebookresearch/textseal"
+    },
+    "bib": "@misc{sander2026textseal2,\n  title={TextSeal2: Distortion-Free LLM Watermarking with Copula Mixing and Memoryless Races},\n  author={Tom Sander and Pierre Fernandez and Itai Gat and Haiming Bao and Jiaxin Shi and Jason Park and Valeriu Lacatusu and Sylvestre-Alvise Rebuffi and Hongyan Chang and Hady Elsahar and Tomáš Souček and Tuan Tran and Surya Parimi and Alexandre Mourachko},\n  year={2026},\n  eprint={2610.40613},\n  archivePrefix={arXiv}\n}"
+  },
+  {
+    "title": "Muse Glimmer 30B: An On-Device Agentic Model",
+    "authors": "Muse Glimmer Team, Meta Superintelligence Labs",
+    "venue": "arXiv, 2026",
+    "year": 2026,
+    "links": {
+      "PDF": "https://arxiv.org/abs/2610.24628",
+      "Models": "https://huggingface.co/meta-models/Muse-Glimmer-30B"
+    },
+    "bib": "@misc{museglimmer2026,\n  title={Muse Glimmer 30B: An On-Device Agentic Model},\n  author={{Muse Glimmer Team, Meta Superintelligence Labs}},\n  year={2026},\n  eprint={2610.24628},\n  archivePrefix={arXiv}\n}"
+  },
+  {
+    "title": "Set block decoding is a language model inference accelerator",
+    "authors": "Itai Gat*, Heli Ben-Hamu*, Marton Havasi, Daniel Haziza, Jeremy Reizenstein, Gabriel Synnaeve, David Lopez-Paz, Brian Karrer, Yaron Lipman",
+    "venue": "arXiv, 2025",
+    "year": 2025,
+    "links": {
+      "PDF": "https://arxiv.org/abs/2509.04185"
+    },
+    "bib": "@misc{gat2025setblockdecodinglanguage,\n  title={Set block decoding is a language model inference accelerator},\n  author={Itai Gat and Heli Ben-Hamu and Marton Havasi and Daniel Haziza and Jeremy Reizenstein and Gabriel Synnaeve and David Lopez-Paz and Brian Karrer and Yaron Lipman},\n  year={2025},\n  eprint={2509.04185},\n  archivePrefix={arXiv}\n}"
+  },
+  {
+    "title": "Corrector Sampling in Language Models",
+    "authors": "Itai Gat, Neta Shaul, Uriel Singer, Yaron Lipman",
+    "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2025",
+    "year": 2025,
+    "links": {
+      "PDF": "https://arxiv.org/abs/2506.06215"
+    },
+    "bib": "@inproceedings{gat2025correctorsamplinglanguagemodels,\n  title={Corrector Sampling in Language Models},\n  author={Itai Gat and Neta Shaul and Uriel Singer and Yaron Lipman},\n  booktitle={NeurIPS},\n  year={2025}\n}"
+  },
+  {
+    "title": "Accelerated Sampling from Masked Diffusion Models via Entropy Bounded Unmasking",
+    "authors": "Heli Ben-Hamu, Itai Gat, Daniel Severo, Niklas Nolte, Brian Karrer",
+    "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2025",
+    "year": 2025,
+    "links": {
+      "PDF": "https://arxiv.org/abs/2505.24857"
+    },
+    "bib": "@inproceedings{benhamu2025acceleratedsamplingmaskeddiffusion,\n  title={Accelerated Sampling from Masked Diffusion Models via Entropy Bounded Unmasking},\n  author={Heli Ben-Hamu and Itai Gat and Daniel Severo and Niklas Nolte and Brian Karrer},\n  booktitle={NeurIPS},\n  year={2025}\n}"
+  },
+  {
+    "title": "Transition Matching: Scalable and Flexible Generative Modeling",
+    "authors": "Neta Shaul, Uriel Singer, Itai Gat, Yaron Lipman",
+    "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2025",
+    "year": 2025,
+    "links": {
+      "PDF": "https://arxiv.org/abs/2506.23589"
+    },
+    "bib": "@inproceedings{shaul2025transitionmatchingscalableflexible,\n  title={Transition Matching: Scalable and Flexible Generative Modeling},\n  author={Neta Shaul and Uriel Singer and Itai Gat and Yaron Lipman},\n  booktitle={NeurIPS},\n  year={2025}\n}"
+  },
+  {
+    "title": "Edit Flows: Flow Matching with Edit Operations",
+    "authors": "Marton Havasi, Brian Karrer, Itai Gat, Ricky TQ Chen",
+    "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2025",
+    "year": 2025,
+    "links": {
+      "PDF": "https://arxiv.org/abs/2506.09018"
+    },
+    "bib": "@inproceedings{havasi2025editflowsflowmatching,\n  title={Edit Flows: Flow Matching with Edit Operations},\n  author={Marton Havasi and Brian Karrer and Itai Gat and Ricky T. Q. Chen},\n  booktitle={NeurIPS},\n  year={2025}\n}"
+  },
+  {
+    "title": "Flow Matching with General Discrete Paths: A Kinetic-Optimal Perspective (Oral)",
+    "authors": "Neta Shaul, Itai Gat, Marton Havasi, Daniel Severo, Anuroop Sriram, Peter Holderrieth, Brian Karrer, Yaron Lipman, Ricky T. Q. Chen",
+    "venue": "International Conference on Learning Representations (ICLR), 2025",
+    "year": 2025,
+    "links": {
+      "PDF": "https://arxiv.org/abs/2412.03487"
+    },
+    "bib": "@inproceedings{shaul2024flow,\n  title={Flow Matching with General Discrete Paths: A Kinetic-Optimal Perspective},\n  author={Neta Shaul and Itai Gat and Marton Havasi and Daniel Severo and Anuroop Sriram and Peter Holderrieth and Brian Karrer and Yaron Lipman and Ricky T. Q. Chen},\n  booktitle={ICLR},\n  year={2025}\n}"
+  },
+  {
+    "title": "Generator Matching: Generative modeling with arbitrary Markov processes (Oral)",
+    "authors": "Peter Holderrieth, Marton Havasi, Jason Yim, Neta Shaul, Itai Gat, Tommi Jaakkola, Brian Karrer, Ricky TQ Chen, Yaron Lipman",
+    "venue": "International Conference on Learning Representations (ICLR), 2025",
+    "year": 2025,
+    "links": {
+      "PDF": "https://arxiv.org/abs/2410.20587"
+    },
+    "bib": "@inproceedings{holderrieth2024generator,\n  title={Generator Matching: Generative modeling with arbitrary Markov processes},\n  author={Peter Holderrieth and Marton Havasi and Jason Yim and Neta Shaul and Itai Gat and Tommi Jaakkola and Brian Karrer and Ricky T. Q. Chen and Yaron Lipman},\n  booktitle={ICLR},\n  year={2025}\n}"
+  },
+  {
+    "title": "Exact Byte-Level Probabilities from Tokenized Language Models for FIM-Tasks and Model Ensembles",
+    "authors": "Buu Phan, Brandon Amos, Itai Gat, Marton Havasi, Matthew Muckley, Karen Ullrich",
+    "venue": "International Conference on Learning Representations (ICLR), 2025",
+    "year": 2025,
+    "links": {
+      "PDF": "https://arxiv.org/abs/2410.09303"
+    },
+    "bib": "@inproceedings{phan2024exact,\n  title={Exact Byte-Level Probabilities from Tokenized Language Models for FIM-Tasks and Model Ensembles},\n  author={Phan, Buu and Amos, Brandon and Gat, Itai and Havasi, Marton and Muckley, Matthew and Ullrich, Karen},\n  booktitle={ICLR},\n  year={2025}\n}"
+  },
+  {
+    "title": "Flow Matching Guide and Code",
+    "authors": "Yaron Lipman, Marton Havasi, Peter Holderrieth, Neta Shaul, Matt Le, Brian Karrer, Ricky TQ Chen, David Lopez-Paz, Heli Ben-Hamu, Itai Gat",
+    "venue": "arXiv, 2024",
+    "year": 2024,
+    "links": {
+      "PDF": "https://arxiv.org/abs/2412.06264",
+      "Code": "https://github.com/facebookresearch/flow_matching"
+    },
+    "bib": "@misc{lipman2024flowmatchingguidecode,\n  title={Flow Matching Guide and Code},\n  author={Yaron Lipman and Marton Havasi and Peter Holderrieth and Neta Shaul and Matt Le and Brian Karrer and Ricky T. Q. Chen and David Lopez-Paz and Heli Ben-Hamu and Itai Gat},\n  year={2024},\n  eprint={2412.06264},\n  archivePrefix={arXiv},\n  primaryClass={cs.LG},\n  url={https://arxiv.org/abs/2412.06264}\n}"
+  },
+  {
+    "title": "Discrete Flow Matching (Spotlight)",
+    "authors": "Itai Gat, Tal Remez, Neta Shaul, Felix Kreuk, Ricky T. Q. Chen, Gabriel Synnaeve, Yossi Adi, Yaron Lipman",
+    "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2024",
+    "year": 2024,
+    "links": {
+      "PDF": "https://arxiv.org/pdf/2407.15595"
+    },
+    "bib": "@inproceedings{gat2024discrete,\n  title={Discrete Flow Matching},\n  author={Itai Gat and Tal Remez and Neta Shaul and Felix Kreuk and Ricky T. Q. Chen and Gabriel Synnaeve and Yossi Adi and Yaron Lipman},\n  booktitle={NeurIPS},\n  year={2024}\n}"
+  },
+  {
+    "title": "The Llama 3 Herd of Models",
+    "authors": "Llama Team, AI @ Meta",
+    "venue": "arXiv, 2024",
+    "year": 2024,
+    "links": {
+      "PDF": "https://arxiv.org/pdf/2407.21783",
+      "Code and Models": "https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/MODEL_CARD.md",
+      "Website": "https://llama.meta.com/"
+    },
+    "bib": "@misc{dubey2024llama3herdmodels,\n  title={The Llama 3 Herd of Models},\n  author={{Llama Team, AI @ Meta}},\n  year={2024},\n  eprint={2407.21783},\n  archivePrefix={arXiv}\n}"
+  },
+  {
+    "title": "D-Flow: Differentiating through Flows for Controlled Generation",
+    "authors": "Heli Ben-Hamu, Omri Puny, Itai Gat, Brian Karrer, Uriel Singer, Yaron Lipman",
+    "venue": "International Conference on Machine Learning (ICML), 2024",
+    "year": 2024,
+    "links": {
+      "PDF": "https://arxiv.org/pdf/2402.14017"
+    },
+    "bib": "@inproceedings{ben2024d,\n  title={D-Flow: Differentiating through Flows for Controlled Generation},\n  author={Ben-Hamu, Heli and Puny, Omri and Gat, Itai and Karrer, Brian and Singer, Uriel and Lipman, Yaron},\n  booktitle={ICML},\n  year={2024}\n}"
+  },
+  {
+    "title": "SpiRit-LM: Interleaved Spoken and Written Language Model",
+    "authors": "Tu Anh Nguyen, Benjamin Muller, Bokai Yu, Marta R. Costa-jussa, Maha Elbayad, Sravya Popuri, Paul-Ambroise Duquenne, Robin Algayres, Ruslan Mavlyutov, Itai Gat, Gabriel Synnaeve, Juan Pino, Benoit Sagot, Emmanuel Dupoux",
+    "venue": "Transactions of the Association for Computational Linguistics (TACL), 2024",
+    "year": 2024,
+    "links": {
+      "PDF": "https://arxiv.org/pdf/2402.05755",
+      "Website": "https://speechbot.github.io/spiritlm/"
+    },
+    "bib": "@inproceedings{nguyen2024spirit,\n  title={Spirit-lm: Interleaved spoken and written language model},\n  author={Nguyen, Tu Anh and Muller, Benjamin and Yu, Bokai and Costa-Jussa, Marta R and Elbayad, Maha and Popuri, Sravya and Duquenne, Paul-Ambroise and Algayres, Robin and Mavlyutov, Ruslan and Gat, Itai and others},\n  booktitle={TACL},\n  year={2024}\n}"
+  },
+  {
+    "title": "Masked Audio Generation using a Single Non-Autoregressive Transformer",
+    "authors": "Alon Ziv, Itai Gat, Gael Le Lan, Tal Remez, Felix Kreuk, Alexandre Defossez, Jade Copet, Gabriel Synnaeve, Yossi Adi",
+    "venue": "International Conference on Learning Representations (ICLR), 2024",
+    "year": 2024,
+    "links": {
+      "PDF": "https://arxiv.org/abs/2401.04577",
+      "Code and Models": "https://github.com/facebookresearch/audiocraft/blob/main/docs/MAGNET.md",
+      "Website": "https://pages.cs.huji.ac.il/adiyoss-lab/MAGNeT/"
+    },
+    "bib": "@inproceedings{ziv2024magnet,\n  title={Masked Audio Generation using a Single Non-Autoregressive Transformer},\n  author={Alon Ziv and Itai Gat and Gael Le Lan and Tal Remez and Felix Kreuk and Alexandre Defossez and Jade Copet and Gabriel Synnaeve and Yossi Adi},\n  year={2024},\n  booktitle={ICLR}\n}"
+  },
+  {
+    "title": "Joint Audio and Symbolic Conditioning for Temporally Controlled Text-to-Music Generation",
+    "authors": "Or Tal, Alon Ziv, Itai Gat, Felix Kreuk, Yossi Adi",
+    "venue": "International Society for Music Information Retrieval (ISMIR), 2024",
+    "year": 2024,
+    "links": {
+      "PDF": "https://arxiv.org/pdf/2406.10970",
+      "Code and Models": "https://github.com/facebookresearch/audiocraft/blob/main/docs/JASCO.md",
+      "Website": "https://pages.cs.huji.ac.il/adiyoss-lab/JASCO/"
+    },
+    "bib": "@inproceedings{tal2024joint,\n  title={Joint Audio and Symbolic Conditioning for Temporally Controlled Text-to-Music Generation},\n  author={Tal, Or and Ziv, Alon and Gat, Itai and Kreuk, Felix and Adi, Yossi},\n  booktitle={ISMIR},\n  year={2024}\n}"
+  },
+  {
+    "title": "Diverse and Aligned Audio-to-Video Generation via Text-to-Video Model Adaptation",
+    "authors": "Guy Yariv, Itai Gat, Sagie Benaim, Lior Wolf, Idan Schwartz, Yossi Adi",
+    "venue": "The Thirty-Eighth AAAI Conference on Artificial Intelligence (AAAI), 2024",
+    "year": 2024,
+    "links": {
+      "PDF": "https://arxiv.org/abs/2309.16429",
+      "Code and Models": "https://github.com/guyyariv/TempoTokens",
+      "Website": "https://pages.cs.huji.ac.il/adiyoss-lab/TempoTokens/"
+    },
+    "bib": "@inproceedings{yariv2024diverse,\n  title={Diverse and Aligned Audio-to-Video Generation via Text-to-Video Model Adaptation},\n  author={Guy Yariv and Itai Gat and Sagie Benaim and Lior Wolf and Idan Schwartz and Yossi Adi},\n  booktitle={AAAI},\n  year={2024}\n}"
+  },
+  {
+    "title": "Layer Collaboration in the Forward-Forward Algorithm",
+    "authors": "Guy Lorberbom*, Itai Gat*, Yossi Adi, Alex Schwing, Tamir Hazan",
+    "venue": "The Thirty-Eighth AAAI Conference on Artificial Intelligence (AAAI), 2024",
+    "year": 2024,
+    "links": {
+      "PDF": "https://arxiv.org/abs/2305.12393"
+    },
+    "bib": "@inproceedings{lorberbom2024layer,\n  title={Layer Collaboration in the Forward-Forward Algorithm},\n  author={Guy Lorberbom and Itai Gat and Yossi Adi and Alex Schwing and Tamir Hazan},\n  booktitle={AAAI},\n  year={2024}\n}"
+  },
+  {
+    "title": "Code Llama: Open Foundation Models for Code",
+    "authors": "Baptiste Rozière, Jonas Gehring, Fabian Gloeckle, Sten Sootla, Itai Gat, Xiaoqing Ellen Tan, Yossi Adi, Jingyu Liu, Tal Remez, Jérémy Rapin, Artyom Kozhevnikov, Ivan Evtimov, Joanna Bitton, Manish Bhatt, Cristian Canton Ferrer, Aaron Grattafiori, Wenhan Xiong, Alexandre Défossez, Jade Copet, Faisal Azhar, Hugo Touvron, Louis Martin, Nicolas Usunier, Thomas Scialom, Gabriel Synnaeve",
+    "venue": "arXiv, 2023",
+    "year": 2023,
+    "links": {
+      "PDF": "https://arxiv.org/abs/2308.12950",
+      "Code and Models": "https://github.com/facebookresearch/codellama",
+      "Blog": "https://ai.meta.com/research/publications/code-llama-open-foundation-models-for-code/"
+    },
+    "bib": "@misc{roziere2023code,\n  title={Code Llama: Open Foundation Models for Code},\n  author={Baptiste Rozière and Jonas Gehring and Fabian Gloeckle and Sten Sootla and Itai Gat and Xiaoqing Ellen Tan and Yossi Adi and Jingyu Liu and Tal Remez and Jérémy Rapin and Artyom Kozhevnikov and Ivan Evtimov and Joanna Bitton and Manish Bhatt and Cristian Canton Ferrer and Aaron Grattafiori and Wenhan Xiong and Alexandre Défossez and Jade Copet and Faisal Azhar and Hugo Touvron and Louis Martin and Nicolas Usunier and Thomas Scialom and Gabriel Synnaeve},\n  year={2023},\n  eprint={2308.12950},\n  archivePrefix={arXiv},\n  primaryClass={cs.CL}\n}"
+  },
+  {
+    "title": "Simple and Controllable Music Generation",
+    "authors": "Jade Copet, Felix Kreuk, Itai Gat, Tal Remez, David Kant, Gabriel Synnaeve, Yossi Adi, Alexandre Défossez",
+    "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2023",
+    "year": 2023,
+    "links": {
+      "PDF": "https://arxiv.org/abs/2306.05284",
+      "Demo": "https://huggingface.co/spaces/facebook/MusicGen",
+      "Code": "https://github.com/facebookresearch/audiocraft"
+    },
+    "bib": "@inproceedings{copet2023simple,\n  title={Simple and Controllable Music Generation},\n  author={Jade Copet and Felix Kreuk and Itai Gat and Tal Remez and David Kant and Gabriel Synnaeve and Yossi Adi and Alexandre Défossez},\n  booktitle={NeurIPS},\n  year={2023}\n}"
+  },
+  {
+    "title": "Textually Pretrained Speech Language Models",
+    "authors": "Michael Hassid, Tal Remez, Tu Anh Nguyen, Itai Gat, Alexis Conneau, Felix Kreuk, Jade Copet, Alexandre Defossez, Gabriel Synnaeve, Emmanuel Dupoux, Roy Schwartz, Yossi Adi",
+    "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2023",
+    "year": 2023,
+    "links": {
+      "PDF": "https://arxiv.org/abs/2305.13009",
+      "Samples": "https://pages.cs.huji.ac.il/adiyoss-lab/twist/"
+    },
+    "bib": "@inproceedings{hassid2023textually,\n  title={Textually Pretrained Speech Language Models},\n  author={Michael Hassid and Tal Remez and Tu Anh Nguyen and Itai Gat and Alexis Conneau and Felix Kreuk and Jade Copet and Alexandre Defossez and Gabriel Synnaeve and Emmanuel Dupoux and Roy Schwartz and Yossi Adi},\n  booktitle={NeurIPS},\n  year={2023}\n}"
+  },
+  {
+    "title": "Expresso: A Benchmark and Analysis of Discrete Expressive Speech Resynthesis",
+    "authors": "Tu Anh Nguyen, Wei-Ning Hsu, Antony d'Avirro, Bowen Shi, Itai Gat, Maryam Fazel-Zarandi, Tal Remez, Jade Copet, Gabriel Synnaeve, Michael Hassid, Felix Kreuk, Yossi Adi, Emmanuel Dupoux",
+    "venue": "International Speech Communication Association (Interspeech), 2023",
+    "year": 2023,
+    "links": {
+      "PDF": "https://arxiv.org/abs/2308.05725"
+    },
+    "bib": "@inproceedings{expresso2023,\n  title={Expresso: A Benchmark and Analysis of Discrete Expressive Speech Resynthesis},\n  author={Tu Anh Nguyen and Wei-Ning Hsu and Antony d'Avirro and Bowen Shi and Itai Gat and Maryam Fazel-Zarandi and Tal Remez and Jade Copet and Gabriel Synnaeve and Michael Hassid and Felix Kreuk and Yossi Adi and Emmanuel Dupoux},\n  booktitle={INTERSPEECH},\n  year={2023}\n}"
+  },
+  {
+    "title": "AudioToken: Adaptation of Text-Conditioned Diffusion Models for Audio-to-Image Generation",
+    "authors": "Guy Yariv, Itai Gat, Lior Wolf, Yossi Adi, Idan Schwartz",
+    "venue": "International Speech Communication Association (Interspeech), 2023",
+    "year": 2023,
+    "links": {
+      "PDF": "https://arxiv.org/abs/2305.13050",
+      "Page": "https://pages.cs.huji.ac.il/adiyoss-lab/AudioToken/",
+      "Code": "https://github.com/guyyariv/AudioToken"
+    },
+    "bib": "@inproceedings{yariv2023audiotoken,\n  title={AudioToken: Adaptation of Text-Conditioned Diffusion Models for Audio-to-Image Generation},\n  author={Guy Yariv and Itai Gat and Lior Wolf and Yossi Adi and Idan Schwartz},\n  booktitle={INTERSPEECH},\n  year={2023}\n}"
+  },
+  {
+    "title": "Augmentation Invariant Discrete Representation for Generative Spoken Language Modeling (Oral)",
+    "authors": "Itai Gat, Felix Kreuk, Tu Anh Nguyen, Ann Lee, Jade Copet, Gabriel Synnaeve, Emmanuel Dupoux, Yossi Adi",
+    "venue": "International Conference on Spoken Language Translation (IWSLT), 2023",
+    "year": 2023,
+    "links": {
+      "PDF": "https://arxiv.org/abs/2209.15483"
+    },
+    "bib": "@inproceedings{gat2023augmentation,\n  title={Augmentation Invariant Discrete Representation for Generative Spoken Language Modeling},\n  author={Itai Gat and Felix Kreuk and Tu Anh Nguyen and Ann Lee and Jade Copet and Gabriel Synnaeve and Emmanuel Dupoux and Yossi Adi},\n  booktitle={IWSLT},\n  year={2023}\n}"
+  },
+  {
+    "title": "On the Importance of Gradient Norm in PAC-Bayesian Bounds",
+    "authors": "Itai Gat, Yossi Adi, Alex Schwing, Tamir Hazan",
+    "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2022",
+    "year": 2022,
+    "links": {
+      "PDF": "https://proceedings.neurips.cc/paper_files/paper/2022/file/6686e3f2e31a0db5bf90ab1cc2272b72-Paper-Conference.pdf"
+    },
+    "bib": "@inproceedings{gat2022importance,\n  title={On the Importance of Gradient Norm in PAC-Bayesian Bounds},\n  author={Gat, Itai and Adi, Yossi and Schwing, Alexander and Hazan, Tamir},\n  booktitle={NeurIPS},\n  year={2022}\n}"
+  },
+  {
+    "title": "A Functional Information Perspective on Model Interpretation",
+    "authors": "Itai Gat, Nitay Calderon, Roi Reichart, Tamir Hazan",
+    "venue": "Proceedings of the International Conference on Machine Learning (ICML), 2022",
+    "year": 2022,
+    "links": {
+      "PDF": "https://proceedings.mlr.press/v162/gat22a/gat22a.pdf",
+      "Code": "https://github.com/nitaytech/FunctionalExplanation"
+    },
+    "bib": "@inproceedings{gat22functional,\n  title={A Functional Information Perspective on Model Interpretation},\n  author={Gat, Itai and Calderon, Nitay and Reichart, Roi and Hazan, Tamir},\n  booktitle={ICML},\n  year={2022}\n}"
+  },
+  {
+    "title": "Speech Emotion Recognition using Self-Supervised Features",
+    "authors": "Edmilson Morais, Ron Hoory, Weizhong Zhu, Itai Gat, Matheus Damasceno, Hagai Aronowitz",
+    "venue": "IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), 2022",
+    "year": 2022,
+    "links": {
+      "PDF": "https://arxiv.org/abs/2202.03896"
+    },
+    "bib": "@inproceedings{Edmilson22SF,\n  title={Speech Emotion Recognition using Self-supervised Features},\n  author={Morais, Edmilson and Hoory, Ron and Zhu, Weizhong and Gat, Itai and Damasceno, Matheus and Aronowitz, Hagai},\n  booktitle={ICASSP},\n  year={2022}\n}"
+  },
+  {
+    "title": "Speaker Normalization for Self-supervised Speech Emotion Recognition",
+    "authors": "Itai Gat, Hagai Aronowitz, Weizhong Zhu, Edmilson Morais, Ron Hoory",
+    "venue": "IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), 2022",
+    "year": 2022,
+    "links": {
+      "PDF": "https://arxiv.org/abs/2202.01252"
+    },
+    "bib": "@inproceedings{gat2022speaker,\n  title={Speaker Normalization for Self-supervised Speech Emotion Recognition},\n  author={Gat, Itai and Aronowitz, Hagai and Zhu, Weizhong and Morais, Edmilson and Hoory, Ron},\n  booktitle={ICASSP},\n  year={2022}\n}"
+  },
+  {
+    "title": "Towards a Common Speech Analysis Engine",
+    "authors": "Hagai Aronowitz, Itai Gat, Edmilson Morais, Weizhong Zhu, Ron Hoory",
+    "venue": "IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), 2022",
+    "year": 2022,
+    "links": {
+      "PDF": "https://arxiv.org/abs/2203.00613"
+    },
+    "bib": "@inproceedings{Aronowitz2022towards,\n  title={Towards a Common Speech Analysis Engine},\n  author={Aronowitz, Hagai and Gat, Itai and Morais, Edmilson and Zhu, Weizhong and Hoory, Ron},\n  booktitle={ICASSP},\n  year={2022}\n}"
+  },
+  {
+    "title": "Latent Space Explanation by Intervention",
+    "authors": "Itai Gat*, Guy Lorberbom*, Idan Schwartz, Tamir Hazan",
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence (AAAI), 2022",
+    "year": 2022,
+    "links": {
+      "PDF": "https://ojs.aaai.org/index.php/AAAI/article/view/19948"
+    },
+    "bib": "@inproceedings{gat2022latent,\n  title={Latent Space Explanation by Intervention},\n  author={Gat, Itai and Lorberbom, Guy and Schwartz, Idan and Hazan, Tamir},\n  booktitle={AAAI},\n  year={2022}\n}"
+  },
+  {
+    "title": "Perceptual Score: What Data Modalities Does Your Model Perceive?",
+    "authors": "Itai Gat, Idan Schwartz, Alexander Schwing",
+    "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2021",
+    "year": 2021,
+    "links": {
+      "PDF": "https://proceedings.neurips.cc/paper/2021/file/b51a15f382ac914391a58850ab343b00-Paper.pdf",
+      "Code": "https://github.com/itaigat/perceptual-score"
+    },
+    "bib": "@inproceedings{gat2021perceptual,\n  title={Perceptual Score: What Data Modalities Does Your Model Perceive?},\n  author={Gat, Itai and Schwartz, Idan and Schwing, Alex},\n  booktitle={NeurIPS},\n  year={2021}\n}"
+  },
+  {
+    "title": "Are VQA Systems RAD? Measuring Robustness to Augmented Data with Focused Interventions",
+    "authors": "Daniel Rosenberg, Itai Gat, Amir Feder, Roi Reichart",
+    "venue": "Association for Computational Linguistics (ACL), 2021",
+    "year": 2021,
+    "links": {
+      "PDF": "https://arxiv.org/abs/2106.04484",
+      "Page": "https://danrosenberg.github.io/rad-measure/"
+    },
+    "bib": "@inproceedings{acl_rosen,\n  author={Daniel Rosenberg and Itai Gat and Amir Feder and Roi Reichart},\n  title={Are {VQA} Systems RAD? Measuring Robustness to Augmented Data with Focused Interventions},\n  booktitle={ACL},\n  year={2021}\n}"
+  },
+  {
+    "title": "Removing Bias in Multi-modal Classifiers: Regularization by Maximizing Functional Entropies",
+    "authors": "Itai Gat, Idan Schwartz, Alexander Schwing, Tamir Hazan",
+    "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2020",
+    "year": 2020,
+    "links": {
+      "PDF": "https://proceedings.neurips.cc/paper/2020/file/20d749bc05f47d2bd3026ce457dcfd8e-Paper.pdf",
+      "Code": "https://github.com/itaigat/removing-bias-in-multi-modal-classifiers"
+    },
+    "bib": "@inproceedings{gat2020,\n  author={Gat, Itai and Schwartz, Idan and Schwing, Alexander and Hazan, Tamir},\n  booktitle={Advances in Neural Information Processing Systems},\n  title={Removing Bias in Multi-modal Classifiers: Regularization by Maximizing Functional Entropies},\n  year={2020}\n}"
+  }
+]

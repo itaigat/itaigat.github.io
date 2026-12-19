@@ -2,18 +2,21 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-HzgHLYum4nIpCD8XDCh/rxXlhN8y0csFqX2zUPH30S0='; img-src 'self'; font-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="description" content="Itai Gat - Research Scientist at Meta Superintelligence Labs (MSL)">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Itai Gat</title>
-<link rel="stylesheet" href="css/main.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/cutive-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="images/prof_pic.jpeg" as="image" fetchpriority="high">
+<style>@font-face{font-family:'Cutive Mono Fallback';src:local('Courier New'),local('Courier'),local('Menlo');size-adjust:100.9%;ascent-override:82.13%;descent-override:27%;line-gap-override:0%}@font-face{font-family:'Cutive Mono';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/cutive-mono-latin-ext.woff2') format('woff2');unicode-range:U+0100-024F,U+0259,U+1E00-1EFF,U+2020,U+20A0-20AB,U+20AD-20CF,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:'Cutive Mono';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/cutive-mono-latin.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}*,*::before,*::after{box-sizing:border-box}body{margin:0;font-family:'Cutive Mono','Cutive Mono Fallback',ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;font-weight:400;font-size:15px;line-height:1.5;color:#5a6067;background-color:#fff}.container{max-width:1140px;margin:0 auto;padding:0 24px}a{color:#e84545;text-decoration:none;transition:color 0.2s,opacity 0.2s}a:hover,a:focus-visible{text-decoration:underline}h2{font-size:40px;font-weight:400;color:#2d3033;margin:0}h3{font-size:28px;font-weight:300;color:#2d3033;margin:28px 0 12px}.hero{display:grid;grid-template-columns:5fr 7fr;gap:32px;align-items:start;margin:72px 0 48px}.profile-pic{display:block;width:200px;height:auto;aspect-ratio:400 / 535;margin-bottom:16px}.bio p{margin:20px 0 28px;color:#6c7279}.email{display:flex;align-items:center;gap:8px;margin:0 0 24px}.icon{display:inline-block;fill:currentColor;flex-shrink:0}.social-links{display:flex;flex-wrap:wrap;gap:10px}.social{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;background-color:#000;color:#fff}.social:hover,.social:focus-visible{opacity:0.78;text-decoration:none}.publications{margin-bottom:64px}.publications h2{margin-bottom:24px}.year-group--deferred{content-visibility:auto;contain-intrinsic-size:auto 320px}.papers{margin:0;padding-left:38px}.paper{margin-bottom:12px}.paper-citation{margin:0}.paper-links{margin-top:2px}.bibtex{display:inline}.bibtex>summary{display:inline;list-style:none;cursor:pointer;color:#e84545}.bibtex>summary::-webkit-details-marker{display:none}.bibtex>summary:hover,.bibtex>summary:focus-visible{text-decoration:underline}.bibtex>summary::after{content:" ]";color:#5a6067}.bibtex>pre{display:block;margin:8px 0 4px;padding:12px;background-color:#f4f4f4;border:1px solid #d8d8d8;border-radius:4px;font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Courier New',monospace;font-size:13px;line-height:1.5;white-space:pre-wrap;overflow-x:auto;color:#2d3033}@media (max-width:768px){.hero{grid-template-columns:1fr;margin:36px 0 32px;gap:20px}.bio p{margin-top:0}}</style>
 </head>
 <body>
 <main class="container">
   <section id="hero" class="hero">
     <div class="identity">
-      <img class="profile-pic" src="images/prof_pic.jpeg" width="200" height="268" alt="Itai Gat">
+      <img class="profile-pic" src="images/prof_pic.jpeg" width="200" height="268" alt="Itai Gat" fetchpriority="high" decoding="sync">
       <h2><b>Itai</b> Gat</h2>
     </div>
     <div class="bio">
@@ -43,110 +46,75 @@
 
   <section id="publications" class="publications">
     <h2>Publications</h2>
-    <h3>2026</h3>
-    <ol class="papers" start="1">
-      <li class="paper">
-        <p class="paper-citation"><b>TextSeal2: Distortion-Free LLM Watermarking with Copula Mixing and Memoryless Races</b>. Tom Sander, Pierre Fernandez, <u>Itai Gat</u>, Haiming Bao, Jiaxin Shi, Jason Park, Valeriu Lacatusu, Sylvestre-Alvise Rebuffi, Hongyan Chang, Hady Elsahar, Tomáš Souček, Tuan Tran, Surya Parimi, Alexandre Mourachko. <em>arXiv, 2026</em></p>
-        <div class="paper-links">[ <a href="https://arxiv.org/abs/2610.40613" target="_blank" rel="noopener noreferrer">PDF</a>, <a href="https://github.com/facebookresearch/textseal" target="_blank" rel="noopener noreferrer">Code</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@misc{sander2026textseal2,
+<div class="year-group"><h3>2026</h3><ol class="papers" start="1">
+<li class="paper"><p class="paper-citation"><b>TextSeal2: Distortion-Free LLM Watermarking with Copula Mixing and Memoryless Races</b>. Tom Sander, Pierre Fernandez, <u>Itai Gat</u>, Haiming Bao, Jiaxin Shi, Jason Park, Valeriu Lacatusu, Sylvestre-Alvise Rebuffi, Hongyan Chang, Hady Elsahar, Tomáš Souček, Tuan Tran, Surya Parimi, Alexandre Mourachko. <em>arXiv, 2026</em></p><div class="paper-links">[ <a href="https://arxiv.org/abs/2610.40613" target="_blank" rel="noopener noreferrer">PDF</a>, <a href="https://github.com/facebookresearch/textseal" target="_blank" rel="noopener noreferrer">Code</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@misc{sander2026textseal2,
   title={TextSeal2: Distortion-Free LLM Watermarking with Copula Mixing and Memoryless Races},
   author={Tom Sander and Pierre Fernandez and Itai Gat and Haiming Bao and Jiaxin Shi and Jason Park and Valeriu Lacatusu and Sylvestre-Alvise Rebuffi and Hongyan Chang and Hady Elsahar and Tomáš Souček and Tuan Tran and Surya Parimi and Alexandre Mourachko},
   year={2026},
   eprint={2610.40613},
   archivePrefix={arXiv}
-}</pre></details></div>
-      </li>
-      <li class="paper">
-        <p class="paper-citation"><b>Muse Glimmer 30B: An On-Device Agentic Model</b>. Muse Glimmer Team, Meta Superintelligence Labs. <em>arXiv, 2026</em></p>
-        <div class="paper-links">[ <a href="https://arxiv.org/abs/2610.24628" target="_blank" rel="noopener noreferrer">PDF</a>, <a href="https://huggingface.co/meta-models/Muse-Glimmer-30B" target="_blank" rel="noopener noreferrer">Models</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@misc{museglimmer2026,
+}</pre></details></div></li>
+<li class="paper"><p class="paper-citation"><b>Muse Glimmer 30B: An On-Device Agentic Model</b>. Muse Glimmer Team, Meta Superintelligence Labs. <em>arXiv, 2026</em></p><div class="paper-links">[ <a href="https://arxiv.org/abs/2610.24628" target="_blank" rel="noopener noreferrer">PDF</a>, <a href="https://huggingface.co/meta-models/Muse-Glimmer-30B" target="_blank" rel="noopener noreferrer">Models</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@misc{museglimmer2026,
   title={Muse Glimmer 30B: An On-Device Agentic Model},
   author={{Muse Glimmer Team, Meta Superintelligence Labs}},
   year={2026},
   eprint={2610.24628},
   archivePrefix={arXiv}
-}</pre></details></div>
-      </li>
-    </ol>
-    <h3>2025</h3>
-    <ol class="papers" start="3">
-      <li class="paper">
-        <p class="paper-citation"><b>Set block decoding is a language model inference accelerator</b>. <u>Itai Gat</u>*, Heli Ben-Hamu*, Marton Havasi, Daniel Haziza, Jeremy Reizenstein, Gabriel Synnaeve, David Lopez-Paz, Brian Karrer, Yaron Lipman. <em>arXiv, 2025</em></p>
-        <div class="paper-links">[ <a href="https://arxiv.org/abs/2509.04185" target="_blank" rel="noopener noreferrer">PDF</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@misc{gat2025setblockdecodinglanguage,
+}</pre></details></div></li>
+</ol></div>
+<div class="year-group"><h3>2025</h3><ol class="papers" start="3">
+<li class="paper"><p class="paper-citation"><b>Set block decoding is a language model inference accelerator</b>. <u>Itai Gat</u>*, Heli Ben-Hamu*, Marton Havasi, Daniel Haziza, Jeremy Reizenstein, Gabriel Synnaeve, David Lopez-Paz, Brian Karrer, Yaron Lipman. <em>arXiv, 2025</em></p><div class="paper-links">[ <a href="https://arxiv.org/abs/2509.04185" target="_blank" rel="noopener noreferrer">PDF</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@misc{gat2025setblockdecodinglanguage,
   title={Set block decoding is a language model inference accelerator},
   author={Itai Gat and Heli Ben-Hamu and Marton Havasi and Daniel Haziza and Jeremy Reizenstein and Gabriel Synnaeve and David Lopez-Paz and Brian Karrer and Yaron Lipman},
   year={2025},
   eprint={2509.04185},
   archivePrefix={arXiv}
-}</pre></details></div>
-      </li>
-      <li class="paper">
-        <p class="paper-citation"><b>Corrector Sampling in Language Models</b>. <u>Itai Gat</u>, Neta Shaul, Uriel Singer, Yaron Lipman. <em>Advances in Neural Information Processing Systems (NeurIPS), 2025</em></p>
-        <div class="paper-links">[ <a href="https://arxiv.org/abs/2506.06215" target="_blank" rel="noopener noreferrer">PDF</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{gat2025correctorsamplinglanguagemodels,
+}</pre></details></div></li>
+<li class="paper"><p class="paper-citation"><b>Corrector Sampling in Language Models</b>. <u>Itai Gat</u>, Neta Shaul, Uriel Singer, Yaron Lipman. <em>Advances in Neural Information Processing Systems (NeurIPS), 2025</em></p><div class="paper-links">[ <a href="https://arxiv.org/abs/2506.06215" target="_blank" rel="noopener noreferrer">PDF</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{gat2025correctorsamplinglanguagemodels,
   title={Corrector Sampling in Language Models},
   author={Itai Gat and Neta Shaul and Uriel Singer and Yaron Lipman},
   booktitle={NeurIPS},
   year={2025}
-}</pre></details></div>
-      </li>
-      <li class="paper">
-        <p class="paper-citation"><b>Accelerated Sampling from Masked Diffusion Models via Entropy Bounded Unmasking</b>. Heli Ben-Hamu, <u>Itai Gat</u>, Daniel Severo, Niklas Nolte, Brian Karrer. <em>Advances in Neural Information Processing Systems (NeurIPS), 2025</em></p>
-        <div class="paper-links">[ <a href="https://arxiv.org/abs/2505.24857" target="_blank" rel="noopener noreferrer">PDF</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{benhamu2025acceleratedsamplingmaskeddiffusion,
+}</pre></details></div></li>
+<li class="paper"><p class="paper-citation"><b>Accelerated Sampling from Masked Diffusion Models via Entropy Bounded Unmasking</b>. Heli Ben-Hamu, <u>Itai Gat</u>, Daniel Severo, Niklas Nolte, Brian Karrer. <em>Advances in Neural Information Processing Systems (NeurIPS), 2025</em></p><div class="paper-links">[ <a href="https://arxiv.org/abs/2505.24857" target="_blank" rel="noopener noreferrer">PDF</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{benhamu2025acceleratedsamplingmaskeddiffusion,
   title={Accelerated Sampling from Masked Diffusion Models via Entropy Bounded Unmasking},
   author={Heli Ben-Hamu and Itai Gat and Daniel Severo and Niklas Nolte and Brian Karrer},
   booktitle={NeurIPS},
   year={2025}
-}</pre></details></div>
-      </li>
-      <li class="paper">
-        <p class="paper-citation"><b>Transition Matching: Scalable and Flexible Generative Modeling</b>. Neta Shaul, Uriel Singer, <u>Itai Gat</u>, Yaron Lipman. <em>Advances in Neural Information Processing Systems (NeurIPS), 2025</em></p>
-        <div class="paper-links">[ <a href="https://arxiv.org/abs/2506.23589" target="_blank" rel="noopener noreferrer">PDF</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{shaul2025transitionmatchingscalableflexible,
+}</pre></details></div></li>
+<li class="paper"><p class="paper-citation"><b>Transition Matching: Scalable and Flexible Generative Modeling</b>. Neta Shaul, Uriel Singer, <u>Itai Gat</u>, Yaron Lipman. <em>Advances in Neural Information Processing Systems (NeurIPS), 2025</em></p><div class="paper-links">[ <a href="https://arxiv.org/abs/2506.23589" target="_blank" rel="noopener noreferrer">PDF</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{shaul2025transitionmatchingscalableflexible,
   title={Transition Matching: Scalable and Flexible Generative Modeling},
   author={Neta Shaul and Uriel Singer and Itai Gat and Yaron Lipman},
   booktitle={NeurIPS},
   year={2025}
-}</pre></details></div>
-      </li>
-      <li class="paper">
-        <p class="paper-citation"><b>Edit Flows: Flow Matching with Edit Operations</b>. Marton Havasi, Brian Karrer, <u>Itai Gat</u>, Ricky TQ Chen. <em>Advances in Neural Information Processing Systems (NeurIPS), 2025</em></p>
-        <div class="paper-links">[ <a href="https://arxiv.org/abs/2506.09018" target="_blank" rel="noopener noreferrer">PDF</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{havasi2025editflowsflowmatching,
+}</pre></details></div></li>
+<li class="paper"><p class="paper-citation"><b>Edit Flows: Flow Matching with Edit Operations</b>. Marton Havasi, Brian Karrer, <u>Itai Gat</u>, Ricky TQ Chen. <em>Advances in Neural Information Processing Systems (NeurIPS), 2025</em></p><div class="paper-links">[ <a href="https://arxiv.org/abs/2506.09018" target="_blank" rel="noopener noreferrer">PDF</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{havasi2025editflowsflowmatching,
   title={Edit Flows: Flow Matching with Edit Operations},
   author={Marton Havasi and Brian Karrer and Itai Gat and Ricky T. Q. Chen},
   booktitle={NeurIPS},
   year={2025}
-}</pre></details></div>
-      </li>
-      <li class="paper">
-        <p class="paper-citation"><b>Flow Matching with General Discrete Paths: A Kinetic-Optimal Perspective (Oral)</b>. Neta Shaul, <u>Itai Gat</u>, Marton Havasi, Daniel Severo, Anuroop Sriram, Peter Holderrieth, Brian Karrer, Yaron Lipman, Ricky T. Q. Chen. <em>International Conference on Learning Representations (ICLR), 2025</em></p>
-        <div class="paper-links">[ <a href="https://arxiv.org/abs/2412.03487" target="_blank" rel="noopener noreferrer">PDF</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{shaul2024flow,
+}</pre></details></div></li>
+<li class="paper"><p class="paper-citation"><b>Flow Matching with General Discrete Paths: A Kinetic-Optimal Perspective (Oral)</b>. Neta Shaul, <u>Itai Gat</u>, Marton Havasi, Daniel Severo, Anuroop Sriram, Peter Holderrieth, Brian Karrer, Yaron Lipman, Ricky T. Q. Chen. <em>International Conference on Learning Representations (ICLR), 2025</em></p><div class="paper-links">[ <a href="https://arxiv.org/abs/2412.03487" target="_blank" rel="noopener noreferrer">PDF</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{shaul2024flow,
   title={Flow Matching with General Discrete Paths: A Kinetic-Optimal Perspective},
   author={Neta Shaul and Itai Gat and Marton Havasi and Daniel Severo and Anuroop Sriram and Peter Holderrieth and Brian Karrer and Yaron Lipman and Ricky T. Q. Chen},
   booktitle={ICLR},
   year={2025}
-}</pre></details></div>
-      </li>
-      <li class="paper">
-        <p class="paper-citation"><b>Generator Matching: Generative modeling with arbitrary Markov processes (Oral)</b>. Peter Holderrieth, Marton Havasi, Jason Yim, Neta Shaul, <u>Itai Gat</u>, Tommi Jaakkola, Brian Karrer, Ricky TQ Chen, Yaron Lipman. <em>International Conference on Learning Representations (ICLR), 2025</em></p>
-        <div class="paper-links">[ <a href="https://arxiv.org/abs/2410.20587" target="_blank" rel="noopener noreferrer">PDF</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{holderrieth2024generator,
+}</pre></details></div></li>
+<li class="paper"><p class="paper-citation"><b>Generator Matching: Generative modeling with arbitrary Markov processes (Oral)</b>. Peter Holderrieth, Marton Havasi, Jason Yim, Neta Shaul, <u>Itai Gat</u>, Tommi Jaakkola, Brian Karrer, Ricky TQ Chen, Yaron Lipman. <em>International Conference on Learning Representations (ICLR), 2025</em></p><div class="paper-links">[ <a href="https://arxiv.org/abs/2410.20587" target="_blank" rel="noopener noreferrer">PDF</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{holderrieth2024generator,
   title={Generator Matching: Generative modeling with arbitrary Markov processes},
   author={Peter Holderrieth and Marton Havasi and Jason Yim and Neta Shaul and Itai Gat and Tommi Jaakkola and Brian Karrer and Ricky T. Q. Chen and Yaron Lipman},
   booktitle={ICLR},
   year={2025}
-}</pre></details></div>
-      </li>
-      <li class="paper">
-        <p class="paper-citation"><b>Exact Byte-Level Probabilities from Tokenized Language Models for FIM-Tasks and Model Ensembles</b>. Buu Phan, Brandon Amos, <u>Itai Gat</u>, Marton Havasi, Matthew Muckley, Karen Ullrich. <em>International Conference on Learning Representations (ICLR), 2025</em></p>
-        <div class="paper-links">[ <a href="https://arxiv.org/abs/2410.09303" target="_blank" rel="noopener noreferrer">PDF</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{phan2024exact,
+}</pre></details></div></li>
+<li class="paper"><p class="paper-citation"><b>Exact Byte-Level Probabilities from Tokenized Language Models for FIM-Tasks and Model Ensembles</b>. Buu Phan, Brandon Amos, <u>Itai Gat</u>, Marton Havasi, Matthew Muckley, Karen Ullrich. <em>International Conference on Learning Representations (ICLR), 2025</em></p><div class="paper-links">[ <a href="https://arxiv.org/abs/2410.09303" target="_blank" rel="noopener noreferrer">PDF</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{phan2024exact,
   title={Exact Byte-Level Probabilities from Tokenized Language Models for FIM-Tasks and Model Ensembles},
   author={Phan, Buu and Amos, Brandon and Gat, Itai and Havasi, Marton and Muckley, Matthew and Ullrich, Karen},
   booktitle={ICLR},
   year={2025}
-}</pre></details></div>
-      </li>
-    </ol>
-    <h3>2024</h3>
-    <ol class="papers" start="11">
-      <li class="paper">
-        <p class="paper-citation"><b>Flow Matching Guide and Code</b>. Yaron Lipman, Marton Havasi, Peter Holderrieth, Neta Shaul, Matt Le, Brian Karrer, Ricky TQ Chen, David Lopez-Paz, Heli Ben-Hamu, <u>Itai Gat</u>. <em>arXiv, 2024</em></p>
-        <div class="paper-links">[ <a href="https://arxiv.org/abs/2412.06264" target="_blank" rel="noopener noreferrer">PDF</a>, <a href="https://github.com/facebookresearch/flow_matching" target="_blank" rel="noopener noreferrer">Code</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@misc{lipman2024flowmatchingguidecode,
+}</pre></details></div></li>
+</ol></div>
+<div class="year-group year-group--deferred"><h3>2024</h3><ol class="papers" start="11">
+<li class="paper"><p class="paper-citation"><b>Flow Matching Guide and Code</b>. Yaron Lipman, Marton Havasi, Peter Holderrieth, Neta Shaul, Matt Le, Brian Karrer, Ricky TQ Chen, David Lopez-Paz, Heli Ben-Hamu, <u>Itai Gat</u>. <em>arXiv, 2024</em></p><div class="paper-links">[ <a href="https://arxiv.org/abs/2412.06264" target="_blank" rel="noopener noreferrer">PDF</a>, <a href="https://github.com/facebookresearch/flow_matching" target="_blank" rel="noopener noreferrer">Code</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@misc{lipman2024flowmatchingguidecode,
   title={Flow Matching Guide and Code},
   author={Yaron Lipman and Marton Havasi and Peter Holderrieth and Neta Shaul and Matt Le and Brian Karrer and Ricky T. Q. Chen and David Lopez-Paz and Heli Ben-Hamu and Itai Gat},
   year={2024},
@@ -154,231 +122,157 @@
   archivePrefix={arXiv},
   primaryClass={cs.LG},
   url={https://arxiv.org/abs/2412.06264}
-}</pre></details></div>
-      </li>
-      <li class="paper">
-        <p class="paper-citation"><b>Discrete Flow Matching (Spotlight)</b>. <u>Itai Gat</u>, Tal Remez, Neta Shaul, Felix Kreuk, Ricky T. Q. Chen, Gabriel Synnaeve, Yossi Adi, Yaron Lipman. <em>Advances in Neural Information Processing Systems (NeurIPS), 2024</em></p>
-        <div class="paper-links">[ <a href="https://arxiv.org/pdf/2407.15595" target="_blank" rel="noopener noreferrer">PDF</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{gat2024discrete,
+}</pre></details></div></li>
+<li class="paper"><p class="paper-citation"><b>Discrete Flow Matching (Spotlight)</b>. <u>Itai Gat</u>, Tal Remez, Neta Shaul, Felix Kreuk, Ricky T. Q. Chen, Gabriel Synnaeve, Yossi Adi, Yaron Lipman. <em>Advances in Neural Information Processing Systems (NeurIPS), 2024</em></p><div class="paper-links">[ <a href="https://arxiv.org/pdf/2407.15595" target="_blank" rel="noopener noreferrer">PDF</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{gat2024discrete,
   title={Discrete Flow Matching},
   author={Itai Gat and Tal Remez and Neta Shaul and Felix Kreuk and Ricky T. Q. Chen and Gabriel Synnaeve and Yossi Adi and Yaron Lipman},
   booktitle={NeurIPS},
   year={2024}
-}</pre></details></div>
-      </li>
-      <li class="paper">
-        <p class="paper-citation"><b>The Llama 3 Herd of Models</b>. Llama Team, AI @ Meta. <em>arXiv, 2024</em></p>
-        <div class="paper-links">[ <a href="https://arxiv.org/pdf/2407.21783" target="_blank" rel="noopener noreferrer">PDF</a>, <a href="https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/MODEL_CARD.md" target="_blank" rel="noopener noreferrer">Code and Models</a>, <a href="https://llama.meta.com/" target="_blank" rel="noopener noreferrer">Website</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@misc{dubey2024llama3herdmodels,
+}</pre></details></div></li>
+<li class="paper"><p class="paper-citation"><b>The Llama 3 Herd of Models</b>. Llama Team, AI @ Meta. <em>arXiv, 2024</em></p><div class="paper-links">[ <a href="https://arxiv.org/pdf/2407.21783" target="_blank" rel="noopener noreferrer">PDF</a>, <a href="https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/MODEL_CARD.md" target="_blank" rel="noopener noreferrer">Code and Models</a>, <a href="https://llama.meta.com/" target="_blank" rel="noopener noreferrer">Website</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@misc{dubey2024llama3herdmodels,
   title={The Llama 3 Herd of Models},
   author={{Llama Team, AI @ Meta}},
   year={2024},
   eprint={2407.21783},
   archivePrefix={arXiv}
-}</pre></details></div>
-      </li>
-      <li class="paper">
-        <p class="paper-citation"><b>D-Flow: Differentiating through Flows for Controlled Generation</b>. Heli Ben-Hamu, Omri Puny, <u>Itai Gat</u>, Brian Karrer, Uriel Singer, Yaron Lipman. <em>International Conference on Machine Learning (ICML), 2024</em></p>
-        <div class="paper-links">[ <a href="https://arxiv.org/pdf/2402.14017" target="_blank" rel="noopener noreferrer">PDF</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{ben2024d,
+}</pre></details></div></li>
+<li class="paper"><p class="paper-citation"><b>D-Flow: Differentiating through Flows for Controlled Generation</b>. Heli Ben-Hamu, Omri Puny, <u>Itai Gat</u>, Brian Karrer, Uriel Singer, Yaron Lipman. <em>International Conference on Machine Learning (ICML), 2024</em></p><div class="paper-links">[ <a href="https://arxiv.org/pdf/2402.14017" target="_blank" rel="noopener noreferrer">PDF</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{ben2024d,
   title={D-Flow: Differentiating through Flows for Controlled Generation},
   author={Ben-Hamu, Heli and Puny, Omri and Gat, Itai and Karrer, Brian and Singer, Uriel and Lipman, Yaron},
   booktitle={ICML},
   year={2024}
-}</pre></details></div>
-      </li>
-      <li class="paper">
-        <p class="paper-citation"><b>SpiRit-LM: Interleaved Spoken and Written Language Model</b>. Tu Anh Nguyen, Benjamin Muller, Bokai Yu, Marta R. Costa-jussa, Maha Elbayad, Sravya Popuri, Paul-Ambroise Duquenne, Robin Algayres, Ruslan Mavlyutov, <u>Itai Gat</u>, Gabriel Synnaeve, Juan Pino, Benoit Sagot, Emmanuel Dupoux. <em>Transactions of the Association for Computational Linguistics (TACL), 2024</em></p>
-        <div class="paper-links">[ <a href="https://arxiv.org/pdf/2402.05755" target="_blank" rel="noopener noreferrer">PDF</a>, <a href="https://speechbot.github.io/spiritlm/" target="_blank" rel="noopener noreferrer">Website</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{nguyen2024spirit,
+}</pre></details></div></li>
+<li class="paper"><p class="paper-citation"><b>SpiRit-LM: Interleaved Spoken and Written Language Model</b>. Tu Anh Nguyen, Benjamin Muller, Bokai Yu, Marta R. Costa-jussa, Maha Elbayad, Sravya Popuri, Paul-Ambroise Duquenne, Robin Algayres, Ruslan Mavlyutov, <u>Itai Gat</u>, Gabriel Synnaeve, Juan Pino, Benoit Sagot, Emmanuel Dupoux. <em>Transactions of the Association for Computational Linguistics (TACL), 2024</em></p><div class="paper-links">[ <a href="https://arxiv.org/pdf/2402.05755" target="_blank" rel="noopener noreferrer">PDF</a>, <a href="https://speechbot.github.io/spiritlm/" target="_blank" rel="noopener noreferrer">Website</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{nguyen2024spirit,
   title={Spirit-lm: Interleaved spoken and written language model},
   author={Nguyen, Tu Anh and Muller, Benjamin and Yu, Bokai and Costa-Jussa, Marta R and Elbayad, Maha and Popuri, Sravya and Duquenne, Paul-Ambroise and Algayres, Robin and Mavlyutov, Ruslan and Gat, Itai and others},
   booktitle={TACL},
   year={2024}
-}</pre></details></div>
-      </li>
-      <li class="paper">
-        <p class="paper-citation"><b>Masked Audio Generation using a Single Non-Autoregressive Transformer</b>. Alon Ziv, <u>Itai Gat</u>, Gael Le Lan, Tal Remez, Felix Kreuk, Alexandre Defossez, Jade Copet, Gabriel Synnaeve, Yossi Adi. <em>International Conference on Learning Representations (ICLR), 2024</em></p>
-        <div class="paper-links">[ <a href="https://arxiv.org/abs/2401.04577" target="_blank" rel="noopener noreferrer">PDF</a>, <a href="https://github.com/facebookresearch/audiocraft/blob/main/docs/MAGNET.md" target="_blank" rel="noopener noreferrer">Code and Models</a>, <a href="https://pages.cs.huji.ac.il/adiyoss-lab/MAGNeT/" target="_blank" rel="noopener noreferrer">Website</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{ziv2024magnet,
+}</pre></details></div></li>
+<li class="paper"><p class="paper-citation"><b>Masked Audio Generation using a Single Non-Autoregressive Transformer</b>. Alon Ziv, <u>Itai Gat</u>, Gael Le Lan, Tal Remez, Felix Kreuk, Alexandre Defossez, Jade Copet, Gabriel Synnaeve, Yossi Adi. <em>International Conference on Learning Representations (ICLR), 2024</em></p><div class="paper-links">[ <a href="https://arxiv.org/abs/2401.04577" target="_blank" rel="noopener noreferrer">PDF</a>, <a href="https://github.com/facebookresearch/audiocraft/blob/main/docs/MAGNET.md" target="_blank" rel="noopener noreferrer">Code and Models</a>, <a href="https://pages.cs.huji.ac.il/adiyoss-lab/MAGNeT/" target="_blank" rel="noopener noreferrer">Website</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{ziv2024magnet,
   title={Masked Audio Generation using a Single Non-Autoregressive Transformer},
   author={Alon Ziv and Itai Gat and Gael Le Lan and Tal Remez and Felix Kreuk and Alexandre Defossez and Jade Copet and Gabriel Synnaeve and Yossi Adi},
   year={2024},
   booktitle={ICLR}
-}</pre></details></div>
-      </li>
-      <li class="paper">
-        <p class="paper-citation"><b>Joint Audio and Symbolic Conditioning for Temporally Controlled Text-to-Music Generation</b>. Or Tal, Alon Ziv, <u>Itai Gat</u>, Felix Kreuk, Yossi Adi. <em>International Society for Music Information Retrieval (ISMIR), 2024</em></p>
-        <div class="paper-links">[ <a href="https://arxiv.org/pdf/2406.10970" target="_blank" rel="noopener noreferrer">PDF</a>, <a href="https://github.com/facebookresearch/audiocraft/blob/main/docs/JASCO.md" target="_blank" rel="noopener noreferrer">Code and Models</a>, <a href="https://pages.cs.huji.ac.il/adiyoss-lab/JASCO/" target="_blank" rel="noopener noreferrer">Website</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{tal2024joint,
+}</pre></details></div></li>
+<li class="paper"><p class="paper-citation"><b>Joint Audio and Symbolic Conditioning for Temporally Controlled Text-to-Music Generation</b>. Or Tal, Alon Ziv, <u>Itai Gat</u>, Felix Kreuk, Yossi Adi. <em>International Society for Music Information Retrieval (ISMIR), 2024</em></p><div class="paper-links">[ <a href="https://arxiv.org/pdf/2406.10970" target="_blank" rel="noopener noreferrer">PDF</a>, <a href="https://github.com/facebookresearch/audiocraft/blob/main/docs/JASCO.md" target="_blank" rel="noopener noreferrer">Code and Models</a>, <a href="https://pages.cs.huji.ac.il/adiyoss-lab/JASCO/" target="_blank" rel="noopener noreferrer">Website</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{tal2024joint,
   title={Joint Audio and Symbolic Conditioning for Temporally Controlled Text-to-Music Generation},
   author={Tal, Or and Ziv, Alon and Gat, Itai and Kreuk, Felix and Adi, Yossi},
   booktitle={ISMIR},
   year={2024}
-}</pre></details></div>
-      </li>
-      <li class="paper">
-        <p class="paper-citation"><b>Diverse and Aligned Audio-to-Video Generation via Text-to-Video Model Adaptation</b>. Guy Yariv, <u>Itai Gat</u>, Sagie Benaim, Lior Wolf, Idan Schwartz, Yossi Adi. <em>The Thirty-Eighth AAAI Conference on Artificial Intelligence (AAAI), 2024</em></p>
-        <div class="paper-links">[ <a href="https://arxiv.org/abs/2309.16429" target="_blank" rel="noopener noreferrer">PDF</a>, <a href="https://github.com/guyyariv/TempoTokens" target="_blank" rel="noopener noreferrer">Code and Models</a>, <a href="https://pages.cs.huji.ac.il/adiyoss-lab/TempoTokens/" target="_blank" rel="noopener noreferrer">Website</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{yariv2024diverse,
+}</pre></details></div></li>
+<li class="paper"><p class="paper-citation"><b>Diverse and Aligned Audio-to-Video Generation via Text-to-Video Model Adaptation</b>. Guy Yariv, <u>Itai Gat</u>, Sagie Benaim, Lior Wolf, Idan Schwartz, Yossi Adi. <em>The Thirty-Eighth AAAI Conference on Artificial Intelligence (AAAI), 2024</em></p><div class="paper-links">[ <a href="https://arxiv.org/abs/2309.16429" target="_blank" rel="noopener noreferrer">PDF</a>, <a href="https://github.com/guyyariv/TempoTokens" target="_blank" rel="noopener noreferrer">Code and Models</a>, <a href="https://pages.cs.huji.ac.il/adiyoss-lab/TempoTokens/" target="_blank" rel="noopener noreferrer">Website</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{yariv2024diverse,
   title={Diverse and Aligned Audio-to-Video Generation via Text-to-Video Model Adaptation},
   author={Guy Yariv and Itai Gat and Sagie Benaim and Lior Wolf and Idan Schwartz and Yossi Adi},
   booktitle={AAAI},
   year={2024}
-}</pre></details></div>
-      </li>
-      <li class="paper">
-        <p class="paper-citation"><b>Layer Collaboration in the Forward-Forward Algorithm</b>. Guy Lorberbom*, <u>Itai Gat</u>*, Yossi Adi, Alex Schwing, Tamir Hazan. <em>The Thirty-Eighth AAAI Conference on Artificial Intelligence (AAAI), 2024</em></p>
-        <div class="paper-links">[ <a href="https://arxiv.org/abs/2305.12393" target="_blank" rel="noopener noreferrer">PDF</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{lorberbom2024layer,
+}</pre></details></div></li>
+<li class="paper"><p class="paper-citation"><b>Layer Collaboration in the Forward-Forward Algorithm</b>. Guy Lorberbom*, <u>Itai Gat</u>*, Yossi Adi, Alex Schwing, Tamir Hazan. <em>The Thirty-Eighth AAAI Conference on Artificial Intelligence (AAAI), 2024</em></p><div class="paper-links">[ <a href="https://arxiv.org/abs/2305.12393" target="_blank" rel="noopener noreferrer">PDF</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{lorberbom2024layer,
   title={Layer Collaboration in the Forward-Forward Algorithm},
   author={Guy Lorberbom and Itai Gat and Yossi Adi and Alex Schwing and Tamir Hazan},
   booktitle={AAAI},
   year={2024}
-}</pre></details></div>
-      </li>
-    </ol>
-    <h3>2023</h3>
-    <ol class="papers" start="20">
-      <li class="paper">
-        <p class="paper-citation"><b>Code Llama: Open Foundation Models for Code</b>. Baptiste Rozière, Jonas Gehring, Fabian Gloeckle, Sten Sootla, <u>Itai Gat</u>, Xiaoqing Ellen Tan, Yossi Adi, Jingyu Liu, Tal Remez, Jérémy Rapin, Artyom Kozhevnikov, Ivan Evtimov, Joanna Bitton, Manish Bhatt, Cristian Canton Ferrer, Aaron Grattafiori, Wenhan Xiong, Alexandre Défossez, Jade Copet, Faisal Azhar, Hugo Touvron, Louis Martin, Nicolas Usunier, Thomas Scialom, Gabriel Synnaeve. <em>arXiv, 2023</em></p>
-        <div class="paper-links">[ <a href="https://arxiv.org/abs/2308.12950" target="_blank" rel="noopener noreferrer">PDF</a>, <a href="https://github.com/facebookresearch/codellama" target="_blank" rel="noopener noreferrer">Code and Models</a>, <a href="https://ai.meta.com/research/publications/code-llama-open-foundation-models-for-code/" target="_blank" rel="noopener noreferrer">Blog</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@misc{roziere2023code,
+}</pre></details></div></li>
+</ol></div>
+<div class="year-group year-group--deferred"><h3>2023</h3><ol class="papers" start="20">
+<li class="paper"><p class="paper-citation"><b>Code Llama: Open Foundation Models for Code</b>. Baptiste Rozière, Jonas Gehring, Fabian Gloeckle, Sten Sootla, <u>Itai Gat</u>, Xiaoqing Ellen Tan, Yossi Adi, Jingyu Liu, Tal Remez, Jérémy Rapin, Artyom Kozhevnikov, Ivan Evtimov, Joanna Bitton, Manish Bhatt, Cristian Canton Ferrer, Aaron Grattafiori, Wenhan Xiong, Alexandre Défossez, Jade Copet, Faisal Azhar, Hugo Touvron, Louis Martin, Nicolas Usunier, Thomas Scialom, Gabriel Synnaeve. <em>arXiv, 2023</em></p><div class="paper-links">[ <a href="https://arxiv.org/abs/2308.12950" target="_blank" rel="noopener noreferrer">PDF</a>, <a href="https://github.com/facebookresearch/codellama" target="_blank" rel="noopener noreferrer">Code and Models</a>, <a href="https://ai.meta.com/research/publications/code-llama-open-foundation-models-for-code/" target="_blank" rel="noopener noreferrer">Blog</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@misc{roziere2023code,
   title={Code Llama: Open Foundation Models for Code},
   author={Baptiste Rozière and Jonas Gehring and Fabian Gloeckle and Sten Sootla and Itai Gat and Xiaoqing Ellen Tan and Yossi Adi and Jingyu Liu and Tal Remez and Jérémy Rapin and Artyom Kozhevnikov and Ivan Evtimov and Joanna Bitton and Manish Bhatt and Cristian Canton Ferrer and Aaron Grattafiori and Wenhan Xiong and Alexandre Défossez and Jade Copet and Faisal Azhar and Hugo Touvron and Louis Martin and Nicolas Usunier and Thomas Scialom and Gabriel Synnaeve},
   year={2023},
   eprint={2308.12950},
   archivePrefix={arXiv},
   primaryClass={cs.CL}
-}</pre></details></div>
-      </li>
-      <li class="paper">
-        <p class="paper-citation"><b>Simple and Controllable Music Generation</b>. Jade Copet, Felix Kreuk, <u>Itai Gat</u>, Tal Remez, David Kant, Gabriel Synnaeve, Yossi Adi, Alexandre Défossez. <em>Advances in Neural Information Processing Systems (NeurIPS), 2023</em></p>
-        <div class="paper-links">[ <a href="https://arxiv.org/abs/2306.05284" target="_blank" rel="noopener noreferrer">PDF</a>, <a href="https://huggingface.co/spaces/facebook/MusicGen" target="_blank" rel="noopener noreferrer">Demo</a>, <a href="https://github.com/facebookresearch/audiocraft" target="_blank" rel="noopener noreferrer">Code</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{copet2023simple,
+}</pre></details></div></li>
+<li class="paper"><p class="paper-citation"><b>Simple and Controllable Music Generation</b>. Jade Copet, Felix Kreuk, <u>Itai Gat</u>, Tal Remez, David Kant, Gabriel Synnaeve, Yossi Adi, Alexandre Défossez. <em>Advances in Neural Information Processing Systems (NeurIPS), 2023</em></p><div class="paper-links">[ <a href="https://arxiv.org/abs/2306.05284" target="_blank" rel="noopener noreferrer">PDF</a>, <a href="https://huggingface.co/spaces/facebook/MusicGen" target="_blank" rel="noopener noreferrer">Demo</a>, <a href="https://github.com/facebookresearch/audiocraft" target="_blank" rel="noopener noreferrer">Code</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{copet2023simple,
   title={Simple and Controllable Music Generation},
   author={Jade Copet and Felix Kreuk and Itai Gat and Tal Remez and David Kant and Gabriel Synnaeve and Yossi Adi and Alexandre Défossez},
   booktitle={NeurIPS},
   year={2023}
-}</pre></details></div>
-      </li>
-      <li class="paper">
-        <p class="paper-citation"><b>Textually Pretrained Speech Language Models</b>. Michael Hassid, Tal Remez, Tu Anh Nguyen, <u>Itai Gat</u>, Alexis Conneau, Felix Kreuk, Jade Copet, Alexandre Defossez, Gabriel Synnaeve, Emmanuel Dupoux, Roy Schwartz, Yossi Adi. <em>Advances in Neural Information Processing Systems (NeurIPS), 2023</em></p>
-        <div class="paper-links">[ <a href="https://arxiv.org/abs/2305.13009" target="_blank" rel="noopener noreferrer">PDF</a>, <a href="https://pages.cs.huji.ac.il/adiyoss-lab/twist/" target="_blank" rel="noopener noreferrer">Samples</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{hassid2023textually,
+}</pre></details></div></li>
+<li class="paper"><p class="paper-citation"><b>Textually Pretrained Speech Language Models</b>. Michael Hassid, Tal Remez, Tu Anh Nguyen, <u>Itai Gat</u>, Alexis Conneau, Felix Kreuk, Jade Copet, Alexandre Defossez, Gabriel Synnaeve, Emmanuel Dupoux, Roy Schwartz, Yossi Adi. <em>Advances in Neural Information Processing Systems (NeurIPS), 2023</em></p><div class="paper-links">[ <a href="https://arxiv.org/abs/2305.13009" target="_blank" rel="noopener noreferrer">PDF</a>, <a href="https://pages.cs.huji.ac.il/adiyoss-lab/twist/" target="_blank" rel="noopener noreferrer">Samples</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{hassid2023textually,
   title={Textually Pretrained Speech Language Models},
   author={Michael Hassid and Tal Remez and Tu Anh Nguyen and Itai Gat and Alexis Conneau and Felix Kreuk and Jade Copet and Alexandre Defossez and Gabriel Synnaeve and Emmanuel Dupoux and Roy Schwartz and Yossi Adi},
   booktitle={NeurIPS},
   year={2023}
-}</pre></details></div>
-      </li>
-      <li class="paper">
-        <p class="paper-citation"><b>Expresso: A Benchmark and Analysis of Discrete Expressive Speech Resynthesis</b>. Tu Anh Nguyen, Wei-Ning Hsu, Antony d&#x27;Avirro, Bowen Shi, <u>Itai Gat</u>, Maryam Fazel-Zarandi, Tal Remez, Jade Copet, Gabriel Synnaeve, Michael Hassid, Felix Kreuk, Yossi Adi, Emmanuel Dupoux. <em>International Speech Communication Association (Interspeech), 2023</em></p>
-        <div class="paper-links">[ <a href="https://arxiv.org/abs/2308.05725" target="_blank" rel="noopener noreferrer">PDF</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{expresso2023,
+}</pre></details></div></li>
+<li class="paper"><p class="paper-citation"><b>Expresso: A Benchmark and Analysis of Discrete Expressive Speech Resynthesis</b>. Tu Anh Nguyen, Wei-Ning Hsu, Antony d&#x27;Avirro, Bowen Shi, <u>Itai Gat</u>, Maryam Fazel-Zarandi, Tal Remez, Jade Copet, Gabriel Synnaeve, Michael Hassid, Felix Kreuk, Yossi Adi, Emmanuel Dupoux. <em>International Speech Communication Association (Interspeech), 2023</em></p><div class="paper-links">[ <a href="https://arxiv.org/abs/2308.05725" target="_blank" rel="noopener noreferrer">PDF</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{expresso2023,
   title={Expresso: A Benchmark and Analysis of Discrete Expressive Speech Resynthesis},
   author={Tu Anh Nguyen and Wei-Ning Hsu and Antony d&#x27;Avirro and Bowen Shi and Itai Gat and Maryam Fazel-Zarandi and Tal Remez and Jade Copet and Gabriel Synnaeve and Michael Hassid and Felix Kreuk and Yossi Adi and Emmanuel Dupoux},
   booktitle={INTERSPEECH},
   year={2023}
-}</pre></details></div>
-      </li>
-      <li class="paper">
-        <p class="paper-citation"><b>AudioToken: Adaptation of Text-Conditioned Diffusion Models for Audio-to-Image Generation</b>. Guy Yariv, <u>Itai Gat</u>, Lior Wolf, Yossi Adi, Idan Schwartz. <em>International Speech Communication Association (Interspeech), 2023</em></p>
-        <div class="paper-links">[ <a href="https://arxiv.org/abs/2305.13050" target="_blank" rel="noopener noreferrer">PDF</a>, <a href="https://pages.cs.huji.ac.il/adiyoss-lab/AudioToken/" target="_blank" rel="noopener noreferrer">Page</a>, <a href="https://github.com/guyyariv/AudioToken" target="_blank" rel="noopener noreferrer">Code</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{yariv2023audiotoken,
+}</pre></details></div></li>
+<li class="paper"><p class="paper-citation"><b>AudioToken: Adaptation of Text-Conditioned Diffusion Models for Audio-to-Image Generation</b>. Guy Yariv, <u>Itai Gat</u>, Lior Wolf, Yossi Adi, Idan Schwartz. <em>International Speech Communication Association (Interspeech), 2023</em></p><div class="paper-links">[ <a href="https://arxiv.org/abs/2305.13050" target="_blank" rel="noopener noreferrer">PDF</a>, <a href="https://pages.cs.huji.ac.il/adiyoss-lab/AudioToken/" target="_blank" rel="noopener noreferrer">Page</a>, <a href="https://github.com/guyyariv/AudioToken" target="_blank" rel="noopener noreferrer">Code</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{yariv2023audiotoken,
   title={AudioToken: Adaptation of Text-Conditioned Diffusion Models for Audio-to-Image Generation},
   author={Guy Yariv and Itai Gat and Lior Wolf and Yossi Adi and Idan Schwartz},
   booktitle={INTERSPEECH},
   year={2023}
-}</pre></details></div>
-      </li>
-      <li class="paper">
-        <p class="paper-citation"><b>Augmentation Invariant Discrete Representation for Generative Spoken Language Modeling (Oral)</b>. <u>Itai Gat</u>, Felix Kreuk, Tu Anh Nguyen, Ann Lee, Jade Copet, Gabriel Synnaeve, Emmanuel Dupoux, Yossi Adi. <em>International Conference on Spoken Language Translation (IWSLT), 2023</em></p>
-        <div class="paper-links">[ <a href="https://arxiv.org/abs/2209.15483" target="_blank" rel="noopener noreferrer">PDF</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{gat2023augmentation,
+}</pre></details></div></li>
+<li class="paper"><p class="paper-citation"><b>Augmentation Invariant Discrete Representation for Generative Spoken Language Modeling (Oral)</b>. <u>Itai Gat</u>, Felix Kreuk, Tu Anh Nguyen, Ann Lee, Jade Copet, Gabriel Synnaeve, Emmanuel Dupoux, Yossi Adi. <em>International Conference on Spoken Language Translation (IWSLT), 2023</em></p><div class="paper-links">[ <a href="https://arxiv.org/abs/2209.15483" target="_blank" rel="noopener noreferrer">PDF</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{gat2023augmentation,
   title={Augmentation Invariant Discrete Representation for Generative Spoken Language Modeling},
   author={Itai Gat and Felix Kreuk and Tu Anh Nguyen and Ann Lee and Jade Copet and Gabriel Synnaeve and Emmanuel Dupoux and Yossi Adi},
   booktitle={IWSLT},
   year={2023}
-}</pre></details></div>
-      </li>
-    </ol>
-    <h3>2022</h3>
-    <ol class="papers" start="26">
-      <li class="paper">
-        <p class="paper-citation"><b>On the Importance of Gradient Norm in PAC-Bayesian Bounds</b>. <u>Itai Gat</u>, Yossi Adi, Alex Schwing, Tamir Hazan. <em>Advances in Neural Information Processing Systems (NeurIPS), 2022</em></p>
-        <div class="paper-links">[ <a href="https://proceedings.neurips.cc/paper_files/paper/2022/file/6686e3f2e31a0db5bf90ab1cc2272b72-Paper-Conference.pdf" target="_blank" rel="noopener noreferrer">PDF</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{gat2022importance,
+}</pre></details></div></li>
+</ol></div>
+<div class="year-group year-group--deferred"><h3>2022</h3><ol class="papers" start="26">
+<li class="paper"><p class="paper-citation"><b>On the Importance of Gradient Norm in PAC-Bayesian Bounds</b>. <u>Itai Gat</u>, Yossi Adi, Alex Schwing, Tamir Hazan. <em>Advances in Neural Information Processing Systems (NeurIPS), 2022</em></p><div class="paper-links">[ <a href="https://proceedings.neurips.cc/paper_files/paper/2022/file/6686e3f2e31a0db5bf90ab1cc2272b72-Paper-Conference.pdf" target="_blank" rel="noopener noreferrer">PDF</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{gat2022importance,
   title={On the Importance of Gradient Norm in PAC-Bayesian Bounds},
   author={Gat, Itai and Adi, Yossi and Schwing, Alexander and Hazan, Tamir},
   booktitle={NeurIPS},
   year={2022}
-}</pre></details></div>
-      </li>
-      <li class="paper">
-        <p class="paper-citation"><b>A Functional Information Perspective on Model Interpretation</b>. <u>Itai Gat</u>, Nitay Calderon, Roi Reichart, Tamir Hazan. <em>Proceedings of the International Conference on Machine Learning (ICML), 2022</em></p>
-        <div class="paper-links">[ <a href="https://proceedings.mlr.press/v162/gat22a/gat22a.pdf" target="_blank" rel="noopener noreferrer">PDF</a>, <a href="https://github.com/nitaytech/FunctionalExplanation" target="_blank" rel="noopener noreferrer">Code</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{gat22functional,
+}</pre></details></div></li>
+<li class="paper"><p class="paper-citation"><b>A Functional Information Perspective on Model Interpretation</b>. <u>Itai Gat</u>, Nitay Calderon, Roi Reichart, Tamir Hazan. <em>Proceedings of the International Conference on Machine Learning (ICML), 2022</em></p><div class="paper-links">[ <a href="https://proceedings.mlr.press/v162/gat22a/gat22a.pdf" target="_blank" rel="noopener noreferrer">PDF</a>, <a href="https://github.com/nitaytech/FunctionalExplanation" target="_blank" rel="noopener noreferrer">Code</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{gat22functional,
   title={A Functional Information Perspective on Model Interpretation},
   author={Gat, Itai and Calderon, Nitay and Reichart, Roi and Hazan, Tamir},
   booktitle={ICML},
   year={2022}
-}</pre></details></div>
-      </li>
-      <li class="paper">
-        <p class="paper-citation"><b>Speech Emotion Recognition using Self-Supervised Features</b>. Edmilson Morais, Ron Hoory, Weizhong Zhu, <u>Itai Gat</u>, Matheus Damasceno, Hagai Aronowitz. <em>IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), 2022</em></p>
-        <div class="paper-links">[ <a href="https://arxiv.org/abs/2202.03896" target="_blank" rel="noopener noreferrer">PDF</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{Edmilson22SF,
+}</pre></details></div></li>
+<li class="paper"><p class="paper-citation"><b>Speech Emotion Recognition using Self-Supervised Features</b>. Edmilson Morais, Ron Hoory, Weizhong Zhu, <u>Itai Gat</u>, Matheus Damasceno, Hagai Aronowitz. <em>IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), 2022</em></p><div class="paper-links">[ <a href="https://arxiv.org/abs/2202.03896" target="_blank" rel="noopener noreferrer">PDF</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{Edmilson22SF,
   title={Speech Emotion Recognition using Self-supervised Features},
   author={Morais, Edmilson and Hoory, Ron and Zhu, Weizhong and Gat, Itai and Damasceno, Matheus and Aronowitz, Hagai},
   booktitle={ICASSP},
   year={2022}
-}</pre></details></div>
-      </li>
-      <li class="paper">
-        <p class="paper-citation"><b>Speaker Normalization for Self-supervised Speech Emotion Recognition</b>. <u>Itai Gat</u>, Hagai Aronowitz, Weizhong Zhu, Edmilson Morais, Ron Hoory. <em>IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), 2022</em></p>
-        <div class="paper-links">[ <a href="https://arxiv.org/abs/2202.01252" target="_blank" rel="noopener noreferrer">PDF</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{gat2022speaker,
+}</pre></details></div></li>
+<li class="paper"><p class="paper-citation"><b>Speaker Normalization for Self-supervised Speech Emotion Recognition</b>. <u>Itai Gat</u>, Hagai Aronowitz, Weizhong Zhu, Edmilson Morais, Ron Hoory. <em>IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), 2022</em></p><div class="paper-links">[ <a href="https://arxiv.org/abs/2202.01252" target="_blank" rel="noopener noreferrer">PDF</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{gat2022speaker,
   title={Speaker Normalization for Self-supervised Speech Emotion Recognition},
   author={Gat, Itai and Aronowitz, Hagai and Zhu, Weizhong and Morais, Edmilson and Hoory, Ron},
   booktitle={ICASSP},
   year={2022}
-}</pre></details></div>
-      </li>
-      <li class="paper">
-        <p class="paper-citation"><b>Towards a Common Speech Analysis Engine</b>. Hagai Aronowitz, <u>Itai Gat</u>, Edmilson Morais, Weizhong Zhu, Ron Hoory. <em>IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), 2022</em></p>
-        <div class="paper-links">[ <a href="https://arxiv.org/abs/2203.00613" target="_blank" rel="noopener noreferrer">PDF</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{Aronowitz2022towards,
+}</pre></details></div></li>
+<li class="paper"><p class="paper-citation"><b>Towards a Common Speech Analysis Engine</b>. Hagai Aronowitz, <u>Itai Gat</u>, Edmilson Morais, Weizhong Zhu, Ron Hoory. <em>IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), 2022</em></p><div class="paper-links">[ <a href="https://arxiv.org/abs/2203.00613" target="_blank" rel="noopener noreferrer">PDF</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{Aronowitz2022towards,
   title={Towards a Common Speech Analysis Engine},
   author={Aronowitz, Hagai and Gat, Itai and Morais, Edmilson and Zhu, Weizhong and Hoory, Ron},
   booktitle={ICASSP},
   year={2022}
-}</pre></details></div>
-      </li>
-      <li class="paper">
-        <p class="paper-citation"><b>Latent Space Explanation by Intervention</b>. <u>Itai Gat</u>*, Guy Lorberbom*, Idan Schwartz, Tamir Hazan. <em>Proceedings of the AAAI Conference on Artificial Intelligence (AAAI), 2022</em></p>
-        <div class="paper-links">[ <a href="https://ojs.aaai.org/index.php/AAAI/article/view/19948" target="_blank" rel="noopener noreferrer">PDF</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{gat2022latent,
+}</pre></details></div></li>
+<li class="paper"><p class="paper-citation"><b>Latent Space Explanation by Intervention</b>. <u>Itai Gat</u>*, Guy Lorberbom*, Idan Schwartz, Tamir Hazan. <em>Proceedings of the AAAI Conference on Artificial Intelligence (AAAI), 2022</em></p><div class="paper-links">[ <a href="https://ojs.aaai.org/index.php/AAAI/article/view/19948" target="_blank" rel="noopener noreferrer">PDF</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{gat2022latent,
   title={Latent Space Explanation by Intervention},
   author={Gat, Itai and Lorberbom, Guy and Schwartz, Idan and Hazan, Tamir},
   booktitle={AAAI},
   year={2022}
-}</pre></details></div>
-      </li>
-    </ol>
-    <h3>2021</h3>
-    <ol class="papers" start="32">
-      <li class="paper">
-        <p class="paper-citation"><b>Perceptual Score: What Data Modalities Does Your Model Perceive?</b>. <u>Itai Gat</u>, Idan Schwartz, Alexander Schwing. <em>Advances in Neural Information Processing Systems (NeurIPS), 2021</em></p>
-        <div class="paper-links">[ <a href="https://proceedings.neurips.cc/paper/2021/file/b51a15f382ac914391a58850ab343b00-Paper.pdf" target="_blank" rel="noopener noreferrer">PDF</a>, <a href="https://github.com/itaigat/perceptual-score" target="_blank" rel="noopener noreferrer">Code</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{gat2021perceptual,
+}</pre></details></div></li>
+</ol></div>
+<div class="year-group year-group--deferred"><h3>2021</h3><ol class="papers" start="32">
+<li class="paper"><p class="paper-citation"><b>Perceptual Score: What Data Modalities Does Your Model Perceive?</b>. <u>Itai Gat</u>, Idan Schwartz, Alexander Schwing. <em>Advances in Neural Information Processing Systems (NeurIPS), 2021</em></p><div class="paper-links">[ <a href="https://proceedings.neurips.cc/paper/2021/file/b51a15f382ac914391a58850ab343b00-Paper.pdf" target="_blank" rel="noopener noreferrer">PDF</a>, <a href="https://github.com/itaigat/perceptual-score" target="_blank" rel="noopener noreferrer">Code</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{gat2021perceptual,
   title={Perceptual Score: What Data Modalities Does Your Model Perceive?},
   author={Gat, Itai and Schwartz, Idan and Schwing, Alex},
   booktitle={NeurIPS},
   year={2021}
-}</pre></details></div>
-      </li>
-      <li class="paper">
-        <p class="paper-citation"><b>Are VQA Systems RAD? Measuring Robustness to Augmented Data with Focused Interventions</b>. Daniel Rosenberg, <u>Itai Gat</u>, Amir Feder, Roi Reichart. <em>Association for Computational Linguistics (ACL), 2021</em></p>
-        <div class="paper-links">[ <a href="https://arxiv.org/abs/2106.04484" target="_blank" rel="noopener noreferrer">PDF</a>, <a href="https://danrosenberg.github.io/rad-measure/" target="_blank" rel="noopener noreferrer">Page</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{acl_rosen,
+}</pre></details></div></li>
+<li class="paper"><p class="paper-citation"><b>Are VQA Systems RAD? Measuring Robustness to Augmented Data with Focused Interventions</b>. Daniel Rosenberg, <u>Itai Gat</u>, Amir Feder, Roi Reichart. <em>Association for Computational Linguistics (ACL), 2021</em></p><div class="paper-links">[ <a href="https://arxiv.org/abs/2106.04484" target="_blank" rel="noopener noreferrer">PDF</a>, <a href="https://danrosenberg.github.io/rad-measure/" target="_blank" rel="noopener noreferrer">Page</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{acl_rosen,
   author={Daniel Rosenberg and Itai Gat and Amir Feder and Roi Reichart},
   title={Are {VQA} Systems RAD? Measuring Robustness to Augmented Data with Focused Interventions},
   booktitle={ACL},
   year={2021}
-}</pre></details></div>
-      </li>
-    </ol>
-    <h3>2020</h3>
-    <ol class="papers" start="34">
-      <li class="paper">
-        <p class="paper-citation"><b>Removing Bias in Multi-modal Classifiers: Regularization by Maximizing Functional Entropies</b>. <u>Itai Gat</u>, Idan Schwartz, Alexander Schwing, Tamir Hazan. <em>Advances in Neural Information Processing Systems (NeurIPS), 2020</em></p>
-        <div class="paper-links">[ <a href="https://proceedings.neurips.cc/paper/2020/file/20d749bc05f47d2bd3026ce457dcfd8e-Paper.pdf" target="_blank" rel="noopener noreferrer">PDF</a>, <a href="https://github.com/itaigat/removing-bias-in-multi-modal-classifiers" target="_blank" rel="noopener noreferrer">Code</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{gat2020,
+}</pre></details></div></li>
+</ol></div>
+<div class="year-group year-group--deferred"><h3>2020</h3><ol class="papers" start="34">
+<li class="paper"><p class="paper-citation"><b>Removing Bias in Multi-modal Classifiers: Regularization by Maximizing Functional Entropies</b>. <u>Itai Gat</u>, Idan Schwartz, Alexander Schwing, Tamir Hazan. <em>Advances in Neural Information Processing Systems (NeurIPS), 2020</em></p><div class="paper-links">[ <a href="https://proceedings.neurips.cc/paper/2020/file/20d749bc05f47d2bd3026ce457dcfd8e-Paper.pdf" target="_blank" rel="noopener noreferrer">PDF</a>, <a href="https://github.com/itaigat/removing-bias-in-multi-modal-classifiers" target="_blank" rel="noopener noreferrer">Code</a>, <details class="bibtex"><summary>BibTeX</summary><pre>@inproceedings{gat2020,
   author={Gat, Itai and Schwartz, Idan and Schwing, Alexander and Hazan, Tamir},
   booktitle={Advances in Neural Information Processing Systems},
   title={Removing Bias in Multi-modal Classifiers: Regularization by Maximizing Functional Entropies},
   year={2020}
-}</pre></details></div>
-      </li>
-    </ol>
+}</pre></details></div></li>
+</ol></div>
   </section>
 </main>
 </body>

@@ -2,18 +2,21 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src '<!-- CSP_STYLE_HASH -->'; img-src 'self'; font-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="description" content="Itai Gat - Research Scientist at Meta Superintelligence Labs (MSL)">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Itai Gat</title>
-<link rel="stylesheet" href="css/main.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/cutive-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="images/prof_pic.jpeg" as="image" fetchpriority="high">
+<!-- INLINE_STYLE -->
 </head>
 <body>
 <main class="container">
   <section id="hero" class="hero">
     <div class="identity">
-      <img class="profile-pic" src="images/prof_pic.jpeg" width="200" height="268" alt="Itai Gat">
+      <img class="profile-pic" src="images/prof_pic.jpeg" width="200" height="268" alt="Itai Gat" fetchpriority="high" decoding="sync">
       <h2><b>Itai</b> Gat</h2>
     </div>
     <div class="bio">

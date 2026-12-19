@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Generate index.html from index_template.html, css/main.css, and publications.json using Python stdlib."""
 
+from __future__ import annotations
+
 import base64
 import hashlib
 from html import escape
@@ -11,9 +13,35 @@ import re
 from urllib.parse import urlparse
 
 PUBS_PLACEHOLDER = "<!-- PUBLICATIONS -->"
+YEAR_NAV_PLACEHOLDER = "<!-- YEAR_NAV -->"
 STYLE_PLACEHOLDER = "<!-- INLINE_STYLE -->"
-CSP_HASH_PLACEHOLDER = "<!-- CSP_STYLE_HASH -->"
+SCRIPT_PLACEHOLDER = "<!-- INLINE_SCRIPT -->"
+CSP_STYLE_PLACEHOLDER = "<!-- CSP_STYLE_HASH -->"
+CSP_SCRIPT_PLACEHOLDER = "<!-- CSP_SCRIPT_HASH -->"
 EAGER_YEAR_GROUPS = 2  # Render top 2 years eagerly; defer layout/paint for older years
+
+INLINE_JS = (
+    "const tBtn=document.getElementById('tBtn');"
+    "if(tBtn){tBtn.addEventListener('click',()=>{"
+    "const dark=document.documentElement.getAttribute('data-theme')==='dark';"
+    "document.documentElement.setAttribute('data-theme',dark?'':'dark');"
+    "tBtn.setAttribute('aria-pressed',String(!dark));"
+    "tBtn.textContent=dark?'\\u263e Dark':'\\u2600 Light';"
+    "});}"
+    "document.addEventListener('click',(e)=>{"
+    "const btn=e.target.closest('.copy-bib');if(!btn)return;"
+    "const pre=btn.closest('details')?.querySelector('pre');if(!pre)return;"
+    "navigator.clipboard?.writeText(pre.textContent.trim()).then(()=>{"
+    "const prev=btn.textContent;btn.textContent='Copied \\u2713';"
+    "setTimeout(()=>{btn.textContent=prev;},1400);"
+    "});"
+    "});"
+)
+
+
+def _sha256_csp(content: str) -> str:
+    digest = hashlib.sha256(content.encode("utf-8")).digest()
+    return "sha256-" + base64.b64encode(digest).decode("ascii")
 
 
 def _validate_https_url(url: str) -> str:
@@ -27,6 +55,13 @@ def _validate_https_url(url: str) -> str:
 
 def _format_authors(authors: str) -> str:
     return escape(authors, quote=True).replace("Itai Gat", "<u>Itai Gat</u>")
+
+
+def _split_title_badge(raw_title: str) -> tuple[str, str | None]:
+    match = re.search(r"\s*\((Oral|Spotlight)\)\s*$", raw_title)
+    if match:
+        return raw_title[: match.start()], match.group(1)
+    return raw_title, None
 
 
 def _validate_paper(paper: dict) -> None:
@@ -52,7 +87,6 @@ def _minify_css(css: str) -> str:
     css = re.sub(r"\s+", " ", css)
     css = re.sub(r"\s*([{}:;,>])\s*", r"\1", css)
     css = css.replace(";}", "}").strip()
-    # Restore space after 'and' in @media queries if needed (e.g. @media screen and (...))
     css = re.sub(r"\band\(", "and (", css)
     for i, s in enumerate(strings):
         css = css.replace(f"__CSS_STR_{i}__", s)
@@ -61,17 +95,16 @@ def _minify_css(css: str) -> str:
 
 def _inline_css(base_dir: Path) -> tuple[str, str]:
     raw_css = (base_dir / "css" / "main.css").read_text(encoding="utf-8")
-    # Adjust relative font paths from css/main.css to root index.html
     root_css = raw_css.replace("url('../fonts/", "url('fonts/")
     minified = _minify_css(root_css)
-    digest = hashlib.sha256(minified.encode("utf-8")).digest()
-    csp_hash = "sha256-" + base64.b64encode(digest).decode("ascii")
-    return minified, csp_hash
+    return minified, _sha256_csp(minified)
 
 
 def _render_paper(paper: dict) -> str:
     _validate_paper(paper)
-    title = escape(paper["title"], quote=True)
+    clean_title, badge = _split_title_badge(paper["title"])
+    title = escape(clean_title, quote=True)
+    badge_html = f' <span class="badge">{escape(badge, quote=True)}</span>' if badge else ""
     authors = _format_authors(paper["authors"])
     venue = paper.get("venue")
     venue_html = f" <em>{escape(venue, quote=True)}</em>" if venue else ""
@@ -87,7 +120,10 @@ def _render_paper(paper: dict) -> str:
         bib_html = (
             '<details class="bibtex">'
             "<summary>BibTeX</summary>"
+            '<div class="bib-box">'
+            '<button type="button" class="copy-bib">Copy</button>'
             f"<pre>{escape(bib.strip(), quote=True)}</pre>"
+            "</div>"
             "</details>"
         )
         prefix = ", ".join(link_items) + (", " if link_items else "")
@@ -97,7 +133,7 @@ def _render_paper(paper: dict) -> str:
 
     parts = [
         '<li class="paper">',
-        f'<p class="paper-citation"><b>{title}</b>. {authors}.{venue_html}</p>',
+        f'<p class="paper-citation"><b>{title}</b>{badge_html}. {authors}.{venue_html}</p>',
     ]
     if links_html:
         parts.append(f'<div class="paper-links">{links_html}</div>')
@@ -105,38 +141,53 @@ def _render_paper(paper: dict) -> str:
     return "".join(parts)
 
 
-def _render_publications(papers: list[dict]) -> str:
+def _render_publications(papers: list[dict]) -> tuple[str, str]:
     blocks = []
+    years = []
     index = 1
     for group_idx, (year, group) in enumerate(groupby(papers, key=lambda p: p["year"])):
+        year_str = escape(str(year), quote=True)
+        years.append(f'<a href="#y{year_str}">{year_str}</a>')
         year_papers = list(group)
         cls = "year-group" if group_idx < EAGER_YEAR_GROUPS else "year-group year-group--deferred"
         items = "\n".join(_render_paper(p) for p in year_papers)
         blocks.append(
-            f'<div class="{cls}">'
-            f"<h3>{escape(str(year), quote=True)}</h3>"
+            f'<div class="{cls}" id="y{year_str}">'
+            f"<h3>{year_str}</h3>"
             f'<ol class="papers" start="{index}">\n{items}\n</ol>'
             "</div>"
         )
         index += len(year_papers)
-    return "\n".join(blocks)
+    return "".join(years), "\n".join(blocks)
 
 
 def build_site() -> None:
     base_dir = Path(__file__).resolve().parent
     template = (base_dir / "index_template.html").read_text(encoding="utf-8")
-    for marker in (PUBS_PLACEHOLDER, STYLE_PLACEHOLDER, CSP_HASH_PLACEHOLDER):
+    for marker in (
+        PUBS_PLACEHOLDER,
+        YEAR_NAV_PLACEHOLDER,
+        STYLE_PLACEHOLDER,
+        SCRIPT_PLACEHOLDER,
+        CSP_STYLE_PLACEHOLDER,
+        CSP_SCRIPT_PLACEHOLDER,
+    ):
         if marker not in template:
             raise ValueError(f"Placeholder {marker!r} not found in index_template.html")
 
-    css_min, csp_hash = _inline_css(base_dir)
+    css_min, style_hash = _inline_css(base_dir)
+    script_hash = _sha256_csp(INLINE_JS)
     papers = json.loads((base_dir / "publications.json").read_text(encoding="utf-8"))
+    year_nav, pubs_html = _render_publications(papers)
 
     rendered = (
         template
-        .replace(CSP_HASH_PLACEHOLDER, csp_hash, 1)
+        .replace(CSP_STYLE_PLACEHOLDER, style_hash, 1)
+        .replace(CSP_SCRIPT_PLACEHOLDER, script_hash, 1)
         .replace(STYLE_PLACEHOLDER, f"<style>{css_min}</style>", 1)
-        .replace(PUBS_PLACEHOLDER, _render_publications(papers), 1)
+        .replace(YEAR_NAV_PLACEHOLDER, year_nav, 1)
+        .replace(PUBS_PLACEHOLDER, pubs_html, 1)
+        .replace(SCRIPT_PLACEHOLDER, f"<script>{INLINE_JS}</script>", 1)
     )
     (base_dir / "index.html").write_text(rendered, encoding="utf-8")
 

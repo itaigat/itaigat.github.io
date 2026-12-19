@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src '<!-- CSP_STYLE_HASH -->'; img-src 'self'; font-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src '<!-- CSP_STYLE_HASH -->'; script-src '<!-- CSP_SCRIPT_HASH -->'; img-src 'self'; font-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="description" content="Itai Gat - Research Scientist at Meta Superintelligence Labs (MSL)">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -14,6 +14,10 @@
 </head>
 <body>
 <main class="container">
+  <div class="top-util">
+    <button type="button" class="theme-toggle" id="tBtn" aria-pressed="false">☾ Dark</button>
+  </div>
+
   <section id="hero" class="hero">
     <div class="identity">
       <img class="profile-pic" src="images/prof_pic.jpeg" width="200" height="268" alt="Itai Gat" fetchpriority="high" decoding="sync">
@@ -24,30 +28,38 @@
         I am a researcher at Meta Superintelligence Labs (MSL), where I am developing state-of-the-art generative models. Before, I obtained my Ph.D. under the supervision of Professor Tamir Hazan at the Technion.
       </p>
       <p class="email">
-        <svg class="icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5.5A2.5 2.5 0 0 1 4.5 3h15A2.5 2.5 0 0 1 22 5.5v13a2.5 2.5 0 0 1-2.5 2.5h-15A2.5 2.5 0 0 1 2 18.5v-13zm2.3-.5L12 10.6 19.7 5H4.3zM20 7.2l-7.4 5.4a1 1 0 0 1-1.2 0L4 7.2V18.5c0 .28.22.5.5.5h15a.5.5 0 0 0 .5-.5V7.2z"/></svg>
+        <svg class="icon" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5.5A2.5 2.5 0 0 1 4.5 3h15A2.5 2.5 0 0 1 22 5.5v13a2.5 2.5 0 0 1-2.5 2.5h-15A2.5 2.5 0 0 1 2 18.5v-13zm2.3-.5L12 10.6 19.7 5H4.3zM20 7.2l-7.4 5.4a1 1 0 0 1-1.2 0L4 7.2V18.5c0 .28.22.5.5.5h15a.5.5 0 0 0 .5-.5V7.2z"/></svg>
         <span>itaigat dot mail at gmail dot com</span>
       </p>
       <nav class="social-links" aria-label="Social links">
-        <a href="https://github.com/itaigat" target="_blank" rel="noopener noreferrer" class="social" aria-label="GitHub">
-          <svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.54 2.87 8.39 6.84 9.75.5.09.68-.22.68-.49 0-.24-.01-.88-.01-1.72-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05A9.38 9.38 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.64 1.03 2.76 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.27 10.27 0 0 0 22 12.26C22 6.58 17.52 2 12 2z"/></svg>
+        <a href="https://github.com/itaigat" target="_blank" rel="noopener noreferrer" class="social">
+          <svg class="icon" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.54 2.87 8.39 6.84 9.75.5.09.68-.22.68-.49 0-.24-.01-.88-.01-1.72-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05A9.38 9.38 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.64 1.03 2.76 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.27 10.27 0 0 0 22 12.26C22 6.58 17.52 2 12 2z"/></svg>
+          <span>GitHub</span>
         </a>
-        <a href="https://scholar.google.com/citations?user=TnJqhXIAAAAJ" target="_blank" rel="noopener noreferrer" class="social" aria-label="Google Scholar">
-          <svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9L12 3zm6.82 6L12 12.72 5.18 9 12 5.28 18.82 9zM17 15.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73v3.72z"/></svg>
+        <a href="https://scholar.google.com/citations?user=TnJqhXIAAAAJ" target="_blank" rel="noopener noreferrer" class="social">
+          <svg class="icon" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9L12 3zm6.82 6L12 12.72 5.18 9 12 5.28 18.82 9zM17 15.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73v3.72z"/></svg>
+          <span>Scholar</span>
         </a>
-        <a href="https://www.linkedin.com/in/itaigat/" target="_blank" rel="noopener noreferrer" class="social" aria-label="LinkedIn">
-          <svg class="icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.94 8.5H3.56V19.5h3.38V8.5zM5.25 3a1.96 1.96 0 1 0 0 3.92 1.96 1.96 0 0 0 0-3.92zM20.44 13.02c0-3.03-1.62-4.44-3.78-4.44-1.74 0-2.52.96-2.96 1.63V8.5h-3.38c.04.93 0 11 0 11h3.38v-6.14c0-.33.02-.66.12-.89.26-.66.86-1.34 1.86-1.34 1.31 0 1.84 1 1.84 2.47v5.9h3.38l-.46-6.48z"/></svg>
+        <a href="https://www.linkedin.com/in/itaigat/" target="_blank" rel="noopener noreferrer" class="social">
+          <svg class="icon" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.94 8.5H3.56V19.5h3.38V8.5zM5.25 3a1.96 1.96 0 1 0 0 3.92 1.96 1.96 0 0 0 0-3.92zM20.44 13.02c0-3.03-1.62-4.44-3.78-4.44-1.74 0-2.52.96-2.96 1.63V8.5h-3.38c.04.93 0 11 0 11h3.38v-6.14c0-.33.02-.66.12-.89.26-.66.86-1.34 1.86-1.34 1.31 0 1.84 1 1.84 2.47v5.9h3.38l-.46-6.48z"/></svg>
+          <span>LinkedIn</span>
         </a>
-        <a href="https://twitter.com/Itai_Gat" target="_blank" rel="noopener noreferrer" class="social" aria-label="Twitter">
-          <svg class="icon" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><path d="M22.46 6c-.77.35-1.6.58-2.46.69a4.3 4.3 0 0 0 1.88-2.38 8.59 8.59 0 0 1-2.72 1.04 4.28 4.28 0 0 0-7.29 3.9A12.14 12.14 0 0 1 3.05 4.8a4.28 4.28 0 0 0 1.32 5.71 4.24 4.24 0 0 1-1.94-.54v.05a4.28 4.28 0 0 0 3.43 4.2 4.3 4.3 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.97A8.58 8.58 0 0 1 2 19.04a12.1 12.1 0 0 0 6.56 1.92c7.88 0 12.2-6.53 12.2-12.2 0-.19 0-.37-.01-.56A8.72 8.72 0 0 0 22.46 6z"/></svg>
+        <a href="https://twitter.com/Itai_Gat" target="_blank" rel="noopener noreferrer" class="social">
+          <svg class="icon" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M22.46 6c-.77.35-1.6.58-2.46.69a4.3 4.3 0 0 0 1.88-2.38 8.59 8.59 0 0 1-2.72 1.04 4.28 4.28 0 0 0-7.29 3.9A12.14 12.14 0 0 1 3.05 4.8a4.28 4.28 0 0 0 1.32 5.71 4.24 4.24 0 0 1-1.94-.54v.05a4.28 4.28 0 0 0 3.43 4.2 4.3 4.3 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.97A8.58 8.58 0 0 1 2 19.04a12.1 12.1 0 0 0 6.56 1.92c7.88 0 12.2-6.53 12.2-12.2 0-.19 0-.37-.01-.56A8.72 8.72 0 0 0 22.46 6z"/></svg>
+          <span>Twitter</span>
         </a>
       </nav>
     </div>
   </section>
 
   <section id="publications" class="publications">
-    <h2>Publications</h2>
+    <div class="pub-header">
+      <h2>Publications</h2>
+      <nav class="year-nav" aria-label="Jump to year"><!-- YEAR_NAV --></nav>
+    </div>
 <!-- PUBLICATIONS -->
   </section>
 </main>
+<!-- INLINE_SCRIPT -->
 </body>
 </html>
